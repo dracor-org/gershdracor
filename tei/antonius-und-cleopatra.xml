@@ -50,13 +50,21 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Antonius und Cleopatra</title>. In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>:
-          Tragödien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="685" to="796"
-          >685–796</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Antonius und Cleopatra</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="685" to="796">685–796</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q606830</idno></bibl>
+        <listEvent>
+          <event type="print" when="1831"><desc/></event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -297,17 +305,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1831">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000001"
-        passive="http://www.wikidata.org/entity/Q606830"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="685"/>
     <front>
