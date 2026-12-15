@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000026" xml:lang="de">
@@ -71,20 +71,25 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="gloster_richard" sex="MALE" ana="http://www.wikidata.org/entity/Q133028">
+          <person xml:id="gloster_richard" sex="MALE">
             <persName>Richard, Herzog von Gloster, nachmals König Richard III.</persName>
+            <idno type="wikidata">Q133028</idno>
           </person>
-          <person xml:id="clarence" sex="MALE" ana="http://www.wikidata.org/entity/Q356173">
+          <person xml:id="clarence" sex="MALE">
             <persName>George, Herzog von Clarence</persName>
+            <idno type="wikidata">Q356173</idno>
           </person>
-          <person xml:id="brakenbury" sex="MALE" ana="http://www.wikidata.org/entity/Q7342288">
+          <person xml:id="brakenbury" sex="MALE">
             <persName>Sir Robert Brakenbury</persName>
+            <idno type="wikidata">Q7342288</idno>
           </person>
-          <person xml:id="hastings" sex="MALE" ana="http://www.wikidata.org/entity/Q1396340">
+          <person xml:id="hastings" sex="MALE">
             <persName>Lord Hastings</persName>
+            <idno type="wikidata">Q1396340</idno>
           </person>
-          <person xml:id="anna" sex="FEMALE" ana="http://www.wikidata.org/entity/Q229218">
+          <person xml:id="anna" sex="FEMALE">
             <persName>Anna</persName>
+            <idno type="wikidata">Q229218</idno>
           </person>
           <person xml:id="erster_edelmann" sex="MALE">
             <persName>Erster Edelmann</persName>
@@ -92,29 +97,37 @@
           <person xml:id="zweiter_edelmann" sex="MALE">
             <persName>Zweiter Edelmann</persName>
           </person>
-          <person xml:id="rivers" sex="MALE" ana="http://www.wikidata.org/entity/Q574171">
+          <person xml:id="rivers" sex="MALE">
             <persName>Graf Rivers</persName>
+            <idno type="wikidata">Q574171</idno>
           </person>
-          <person xml:id="grey" sex="MALE" ana="http://www.wikidata.org/entity/Q756948">
+          <person xml:id="grey" sex="MALE">
             <persName>Lord Grey</persName>
+            <idno type="wikidata">Q756948</idno>
           </person>
-          <person xml:id="elisabeth" sex="FEMALE" ana="http://www.wikidata.org/entity/Q229214">
+          <person xml:id="elisabeth" sex="FEMALE">
             <persName>Elisabeth</persName>
+            <idno type="wikidata">Q229214</idno>
           </person>
-          <person xml:id="buckingham" sex="MALE" ana="http://www.wikidata.org/entity/Q714480">
+          <person xml:id="buckingham" sex="MALE">
             <persName>Herzog von Buckingham</persName>
+            <idno type="wikidata">Q714480</idno>
           </person>
-          <person xml:id="stanley" sex="MALE" ana="http://www.wikidata.org/entity/Q335295">
+          <person xml:id="stanley" sex="MALE">
             <persName>Lord Stanley</persName>
+            <idno type="wikidata">Q335295</idno>
           </person>
-          <person xml:id="margareta" sex="FEMALE" ana="http://www.wikidata.org/entity/Q231145">
+          <person xml:id="margareta" sex="FEMALE">
             <persName>Margareta</persName>
+            <idno type="wikidata">Q231145</idno>
           </person>
-          <person xml:id="dorset" sex="MALE" ana="http://www.wikidata.org/entity/Q277577">
+          <person xml:id="dorset" sex="MALE">
             <persName>Marquis von Dorset</persName>
+            <idno type="wikidata">Q277577</idno>
           </person>
-          <person xml:id="catesby" sex="MALE" ana="http://www.wikidata.org/entity/Q3568489">
+          <person xml:id="catesby" sex="MALE">
             <persName>Sir William Catesby</persName>
+            <idno type="wikidata">Q3568489</idno>
           </person>
           <person xml:id="erster_moerder" sex="MALE">
             <persName>Erster Mörder</persName>
@@ -122,17 +135,21 @@
           <person xml:id="zweiter_moerder" sex="MALE">
             <persName>Zweiter Mörder</persName>
           </person>
-          <person xml:id="eduard" sex="MALE" ana="http://www.wikidata.org/entity/Q160341">
+          <person xml:id="eduard" sex="MALE">
             <persName>König Eduard IV.</persName>
+            <idno type="wikidata">Q160341</idno>
           </person>
-          <person xml:id="sohn" sex="MALE" ana="http://www.wikidata.org/entity/Q725833">
+          <person xml:id="sohn" sex="MALE">
             <persName>Ein junger Sohn des Clarence</persName>
+            <idno type="wikidata">Q725833</idno>
           </person>
-          <person xml:id="herzogin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q238004">
+          <person xml:id="herzogin" sex="FEMALE">
             <persName>Herzogin von York</persName>
+            <idno type="wikidata">Q238004</idno>
           </person>
-          <person xml:id="tochter" sex="FEMALE" ana="http://www.wikidata.org/entity/Q241806">
+          <person xml:id="tochter" sex="FEMALE">
             <persName>Eine junge Tochter des Clarence</persName>
+            <idno type="wikidata">Q241806</idno>
           </person>
           <person xml:id="erster_buerger" sex="MALE">
             <persName>Erster Bürger</persName>
@@ -143,23 +160,28 @@
           <person xml:id="dritter_buerger" sex="MALE">
             <persName>Dritter Bürger</persName>
           </person>
-          <person xml:id="erzbischof" sex="MALE" ana="http://www.wikidata.org/entity/Q3525529">
+          <person xml:id="erzbischof" sex="MALE">
             <persName>Erzbischof von York</persName>
+            <idno type="wikidata">Q3525529</idno>
           </person>
-          <person xml:id="york" sex="MALE" ana="http://www.wikidata.org/entity/Q221367">
+          <person xml:id="york" sex="MALE">
             <persName>Richard, Herzog von York</persName>
+            <idno type="wikidata">Q221367</idno>
           </person>
           <person xml:id="bote_ii-4" sex="MALE">
             <persName>Ein Bote (II/4)</persName>
           </person>
-          <person xml:id="prinz" sex="MALE" ana="http://www.wikidata.org/entity/Q170470">
+          <person xml:id="prinz" sex="MALE">
             <persName>Eduard, Prinz von Wales, nachmals König Eduard V.</persName>
+            <idno type="wikidata">Q170470</idno>
           </person>
-          <person xml:id="mayor" sex="MALE" ana="http://www.wikidata.org/entity/Q5339819">
+          <person xml:id="mayor" sex="MALE">
             <persName>Lord Mayor von London</persName>
+            <idno type="wikidata">Q5339819</idno>
           </person>
-          <person xml:id="kardinal" sex="MALE" ana="http://www.wikidata.org/entity/Q1968450">
+          <person xml:id="kardinal" sex="MALE">
             <persName>Kardinal Bourchier, Erzbischof von Canterbury</persName>
+            <idno type="wikidata">Q1968450</idno>
           </person>
           <person xml:id="bote_iii-2" sex="MALE">
             <persName>Ein Bote (III/2)</persName>
@@ -170,17 +192,21 @@
           <person xml:id="priester" sex="MALE">
             <persName>Ein Priester</persName>
           </person>
-          <person xml:id="ratcliff" sex="MALE" ana="http://www.wikidata.org/entity/Q7328600">
+          <person xml:id="ratcliff" sex="MALE">
             <persName>Sir Richard Ratcliff</persName>
+            <idno type="wikidata">Q7328600</idno>
           </person>
-          <person xml:id="vaughan" sex="MALE" ana="http://www.wikidata.org/entity/Q6223054">
+          <person xml:id="vaughan" sex="MALE">
             <persName>Sir Thomas Vaughan</persName>
+            <idno type="wikidata">Q6223054</idno>
           </person>
-          <person xml:id="ely" sex="MALE" ana="http://www.wikidata.org/entity/Q672779">
+          <person xml:id="ely" sex="MALE">
             <persName>Bischof von Ely</persName>
+            <idno type="wikidata">Q672779</idno>
           </person>
-          <person xml:id="lovel" sex="MALE" ana="http://www.wikidata.org/entity/Q5481762">
+          <person xml:id="lovel" sex="MALE">
             <persName>Lord Lovel</persName>
+            <idno type="wikidata">Q5481762</idno>
           </person>
           <person xml:id="kanzellist" sex="MALE">
             <persName>Ein Kanzellist</persName>
@@ -191,8 +217,9 @@
           <person xml:id="edelknabe" sex="MALE">
             <persName>Ein Edelknabe</persName>
           </person>
-          <person xml:id="tyrrel" sex="MALE" ana="http://www.wikidata.org/entity/Q1439554">
+          <person xml:id="tyrrel" sex="MALE">
             <persName>Sir James Tyrrel</persName>
+            <idno type="wikidata">Q1439554</idno>
           </person>
           <person xml:id="bote_iv-4" sex="MALE">
             <persName>Ein Bote (IV/4)</persName>
@@ -206,29 +233,37 @@
           <person xml:id="vierter_bote" sex="MALE">
             <persName>Vierter Bote</persName>
           </person>
-          <person xml:id="urswick" sex="MALE" ana="http://www.wikidata.org/entity/Q5113359">
+          <person xml:id="urswick" sex="MALE">
             <persName>Christopher Urswick</persName>
+            <idno type="wikidata">Q5113359</idno>
           </person>
-          <person xml:id="sheriff" sex="MALE" ana="http://www.wikidata.org/entity/Q5725046">
+          <person xml:id="sheriff" sex="MALE">
             <persName>Sheriff von Wiltshire</persName>
+            <idno type="wikidata">Q5725046</idno>
           </person>
-          <person xml:id="richmond" sex="MALE" ana="http://www.wikidata.org/entity/Q675493">
+          <person xml:id="richmond" sex="MALE">
             <persName>Heinrich, Graf von Richmond, nachmals König Heinrich VII.</persName>
+            <idno type="wikidata">Q675493</idno>
           </person>
-          <person xml:id="oxford" sex="MALE" ana="http://www.wikidata.org/entity/Q1332495">
+          <person xml:id="oxford" sex="MALE">
             <persName>Graf von Oxford</persName>
+            <idno type="wikidata">Q1332495</idno>
           </person>
-          <person xml:id="herbert" sex="MALE" ana="http://www.wikidata.org/entity/Q75387604">
+          <person xml:id="herbert" sex="MALE">
             <persName>Sir Walter Herbert</persName>
+            <idno type="wikidata">Q75387604</idno>
           </person>
-          <person xml:id="blunt" sex="MALE" ana="http://www.wikidata.org/entity/Q6129895">
+          <person xml:id="blunt" sex="MALE">
             <persName>Sir James Blunt</persName>
+            <idno type="wikidata">Q6129895</idno>
           </person>
-          <person xml:id="surrey" sex="MALE" ana="http://www.wikidata.org/entity/Q709340">
+          <person xml:id="surrey" sex="MALE">
             <persName>Graf von Surrey</persName>
+            <idno type="wikidata">Q709340</idno>
           </person>
-          <person xml:id="norfolk" sex="MALE" ana="http://www.wikidata.org/entity/Q953120">
+          <person xml:id="norfolk" sex="MALE">
             <persName>Herzog von Norfolk</persName>
+            <idno type="wikidata">Q953120</idno>
           </person>
           <person xml:id="geist_des_prinzen_eduard" sex="MALE">
             <persName>Der Geist des Prinzen Eduard</persName>

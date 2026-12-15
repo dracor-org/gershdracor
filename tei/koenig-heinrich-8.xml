@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000022" xml:lang="de">
@@ -70,17 +70,21 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="buckingham" sex="MALE" ana="http://www.wikidata.org/entity/Q726243">
+          <person xml:id="buckingham" sex="MALE">
             <persName>Herzog von Buckingham</persName>
+            <idno type="wikidata">Q726243</idno>
           </person>
-          <person xml:id="norfolk" sex="MALE" ana="http://www.wikidata.org/entity/Q709340">
+          <person xml:id="norfolk" sex="MALE">
             <persName>Herzog von Norfolk</persName>
+            <idno type="wikidata">Q709340</idno>
           </person>
-          <person xml:id="abergavenny" sex="MALE" ana="http://www.wikidata.org/entity/Q1507985">
+          <person xml:id="abergavenny" sex="MALE">
             <persName>Lord Abergavenny</persName>
+            <idno type="wikidata">Q1507985</idno>
           </person>
-          <person xml:id="wolsey" sex="MALE" ana="http://www.wikidata.org/entity/Q206512">
+          <person xml:id="wolsey" sex="MALE">
             <persName>Kardinal Wolsey</persName>
+            <idno type="wikidata">Q206512</idno>
           </person>
           <person xml:id="schreiber_i-1" sex="MALE">
             <persName>Ein Schreiber (I/1)</persName>
@@ -91,30 +95,36 @@
           <person xml:id="gerichtsdiener" sex="MALE">
             <persName>Ein Gerichtsdiener</persName>
           </person>
-          <person xml:id="koenig" sex="MALE" ana="http://www.wikidata.org/entity/Q38370">
+          <person xml:id="koenig" sex="MALE">
             <persName>König Heinrich VIII.</persName>
+            <idno type="wikidata">Q38370</idno>
           </person>
-          <person xml:id="koenigin_katharina" sex="FEMALE"
-            ana="http://www.wikidata.org/entity/Q162819">
+          <person xml:id="koenigin_katharina" sex="FEMALE">
             <persName>Katharina, Königin von England</persName>
+            <idno type="wikidata">Q162819</idno>
           </person>
           <person xml:id="haushofmeister" sex="MALE">
             <persName>Haushofmeister des Herzogs von Buckingham</persName>
           </person>
-          <person xml:id="lord_kaemmerer" sex="MALE" ana="http://www.wikidata.org/entity/Q549866">
+          <person xml:id="lord_kaemmerer" sex="MALE">
             <persName>Lord Kämmerer</persName>
+            <idno type="wikidata">Q549866</idno>
           </person>
-          <person xml:id="sands" sex="MALE" ana="http://www.wikidata.org/entity/Q8018111">
+          <person xml:id="sands" sex="MALE">
             <persName>Lord Sands</persName>
+            <idno type="wikidata">Q8018111</idno>
           </person>
-          <person xml:id="lovell" sex="MALE" ana="http://www.wikidata.org/entity/Q7791938">
+          <person xml:id="lovell" sex="MALE">
             <persName>Sir Thomas Lovell</persName>
+            <idno type="wikidata">Q7791938</idno>
           </person>
-          <person xml:id="guilford" sex="MALE" ana="http://www.wikidata.org/entity/Q5722296">
+          <person xml:id="guilford" sex="MALE">
             <persName>Sir Heinrich Guilford</persName>
+            <idno type="wikidata">Q5722296</idno>
           </person>
-          <person xml:id="anna" sex="FEMALE" ana="http://www.wikidata.org/entity/Q80823">
+          <person xml:id="anna" sex="FEMALE">
             <persName>Anna Bullen</persName>
+            <idno type="wikidata">Q80823</idno>
           </person>
           <person xml:id="diener" sex="MALE">
             <persName>Ein Diener</persName>
@@ -125,17 +135,21 @@
           <person xml:id="zweiter" sex="MALE">
             <persName>Zweiter Edelmann</persName>
           </person>
-          <person xml:id="vaux" sex="MALE" ana="http://www.wikidata.org/entity/Q8205978">
+          <person xml:id="vaux" sex="MALE">
             <persName>Sir Nikolas Vaux</persName>
+            <idno type="wikidata">Q8205978</idno>
           </person>
-          <person xml:id="suffolk" sex="MALE" ana="http://www.wikidata.org/entity/Q337635">
+          <person xml:id="suffolk" sex="MALE">
             <persName>Herzog von Suffolk</persName>
+            <idno type="wikidata">Q337635</idno>
           </person>
-          <person xml:id="campejus" sex="MALE" ana="http://www.wikidata.org/entity/Q222941">
+          <person xml:id="campejus" sex="MALE">
             <persName>Kardinal Campejus</persName>
+            <idno type="wikidata">Q222941</idno>
           </person>
-          <person xml:id="gardiner" sex="MALE" ana="http://www.wikidata.org/entity/Q719423">
+          <person xml:id="gardiner" sex="MALE">
             <persName>Gardiner, Bischof von Winchester</persName>
+            <idno type="wikidata">Q719423</idno>
           </person>
           <person xml:id="hofdame" sex="FEMALE">
             <persName>Eine alte Hofdame</persName>
@@ -149,17 +163,20 @@
           <person xml:id="griffith" sex="MALE">
             <persName>Griffith</persName>
           </person>
-          <person xml:id="lincoln" sex="MALE" ana="http://www.wikidata.org/entity/Q6245217">
+          <person xml:id="lincoln" sex="MALE">
             <persName>Bischof von Lincoln</persName>
+            <idno type="wikidata">Q6245217</idno>
           </person>
           <person xml:id="edelmann" sex="MALE">
             <persName>Ein Edelmann</persName>
           </person>
-          <person xml:id="surrey" sex="MALE" ana="http://www.wikidata.org/entity/Q503816">
+          <person xml:id="surrey" sex="MALE">
             <persName>Graf von Surrey</persName>
+            <idno type="wikidata">Q503816</idno>
           </person>
-          <person xml:id="cromwell" sex="MALE" ana="http://www.wikidata.org/entity/Q44279">
+          <person xml:id="cromwell" sex="MALE">
             <persName>Cromwell</persName>
+            <idno type="wikidata">Q44279</idno>
           </person>
           <person xml:id="dritter" sex="MALE">
             <persName>Dritter Edelmann</persName>
@@ -170,17 +187,20 @@
           <person xml:id="bote" sex="MALE">
             <persName>Bote</persName>
           </person>
-          <person xml:id="capucius" sex="MALE" ana="http://www.wikidata.org/entity/Q602596">
+          <person xml:id="capucius" sex="MALE">
             <persName>Capucius</persName>
+            <idno type="wikidata">Q602596</idno>
           </person>
           <person xml:id="page" sex="MALE">
             <persName>Ein Page</persName>
           </person>
-          <person xml:id="denny" sex="MALE" ana="http://www.wikidata.org/entity/Q3888459">
+          <person xml:id="denny" sex="MALE">
             <persName>Sir Anton Denny</persName>
+            <idno type="wikidata">Q3888459</idno>
           </person>
-          <person xml:id="cranmer" sex="MALE" ana="http://www.wikidata.org/entity/Q199894">
+          <person xml:id="cranmer" sex="MALE">
             <persName>Cranmer, Erzbischof von Canterbury</persName>
+            <idno type="wikidata">Q199894</idno>
           </person>
           <person xml:id="hofkavalier" sex="MALE">
             <persName>Hofkavalier</persName>
@@ -188,11 +208,13 @@
           <person xml:id="tuersteher" sex="MALE">
             <persName>Türsteher</persName>
           </person>
-          <person xml:id="butts" sex="MALE" ana="http://www.wikidata.org/entity/Q8006232">
+          <person xml:id="butts" sex="MALE">
             <persName>Doktor Butts</persName>
+            <idno type="wikidata">Q8006232</idno>
           </person>
-          <person xml:id="kanzler" sex="MALE" ana="http://www.wikidata.org/entity/Q42544">
+          <person xml:id="kanzler" sex="MALE">
             <persName>Lord Kanzler</persName>
+            <idno type="wikidata">Q42544</idno>
           </person>
           <personGrp xml:id="alle_v-2" sex="MALE">
             <name>Alle (V/2)</name>

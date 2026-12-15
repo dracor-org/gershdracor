@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000014" xml:lang="de">
@@ -71,53 +71,69 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="bernardo" sex="MALE" ana="http://www.wikidata.org/entity/Q64145633">
+          <person xml:id="bernardo" sex="MALE">
             <persName>Bernardo</persName>
+            <idno type="wikidata">Q64145633</idno>
           </person>
-          <person xml:id="francisco" sex="MALE" ana="http://www.wikidata.org/entity/Q64145634">
+          <person xml:id="francisco" sex="MALE">
             <persName>Francisco</persName>
+            <idno type="wikidata">Q64145634</idno>
           </person>
-          <person xml:id="horatio" sex="MALE" ana="http://www.wikidata.org/entity/Q3140503">
+          <person xml:id="horatio" sex="MALE">
             <persName>Horatio</persName>
+            <idno type="wikidata">Q3140503</idno>
           </person>
-          <person xml:id="marcellus" sex="MALE" ana="http://www.wikidata.org/entity/Q64145631">
+          <person xml:id="marcellus" sex="MALE">
             <persName>Marcellus</persName>
+            <idno type="wikidata">Q64145631</idno>
           </person>
-          <person xml:id="koenig" sex="MALE" ana="http://www.wikidata.org/entity/Q1811294">
+          <person xml:id="koenig" sex="MALE">
             <persName>Claudius, König von Dänemark</persName>
+            <idno type="wikidata">Q1811294</idno>
           </person>
-          <person xml:id="cornelius" sex="MALE" ana="http://www.wikidata.org/entity/Q64145629">
+          <person xml:id="cornelius" sex="MALE">
             <persName>Cornelius</persName>
+            <idno type="wikidata">Q64145629</idno>
           </person>
-          <person xml:id="voltimand" sex="MALE" ana="http://www.wikidata.org/entity/Q64145627">
+          <person xml:id="voltimand" sex="MALE">
             <persName>Voltimand</persName>
+            <idno type="wikidata">Q64145627</idno>
           </person>
-          <person xml:id="laertes" sex="MALE" ana="http://www.wikidata.org/entity/Q2471533">
+          <person xml:id="laertes" sex="MALE">
             <persName>Laertes</persName>
+            <idno type="wikidata">Q2471533</idno>
           </person>
-          <person xml:id="polonius" sex="MALE" ana="http://www.wikidata.org/entity/Q780191">
+          <person xml:id="polonius" sex="MALE">
             <persName>Polonius</persName>
+            <idno type="wikidata">Q780191</idno>
           </person>
-          <person xml:id="hamlet" sex="MALE" ana="http://www.wikidata.org/entity/Q2447542">
+          <person xml:id="hamlet" sex="MALE">
             <persName>Hamlet</persName>
+            <idno type="wikidata">Q2447542</idno>
           </person>
-          <person xml:id="koenigin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q546616">
+          <person xml:id="koenigin" sex="FEMALE">
             <persName>Gertrude, Königin von Dänemark</persName>
+            <idno type="wikidata">Q546616</idno>
           </person>
-          <person xml:id="ophelia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q1800888">
+          <person xml:id="ophelia" sex="FEMALE">
             <persName>Ophelia</persName>
+            <idno type="wikidata">Q1800888</idno>
           </person>
-          <person xml:id="geist" sex="MALE" ana="http://www.wikidata.org/entity/Q1813659">
+          <person xml:id="geist" sex="MALE">
             <persName>Der Geist von Hamlets Vater</persName>
+            <idno type="wikidata">Q1813659</idno>
           </person>
-          <person xml:id="reinhold" sex="MALE" ana="http://www.wikidata.org/entity/Q64145635">
+          <person xml:id="reinhold" sex="MALE">
             <persName>Reinhold</persName>
+            <idno type="wikidata">Q64145635</idno>
           </person>
-          <person xml:id="rosenkranz" sex="MALE" ana="http://www.wikidata.org/entity/Q64145623">
+          <person xml:id="rosenkranz" sex="MALE">
             <persName>Rosenkranz</persName>
+            <idno type="wikidata">Q64145623</idno>
           </person>
-          <person xml:id="gueldenstern" sex="MALE" ana="http://www.wikidata.org/entity/Q64145625">
+          <person xml:id="gueldenstern" sex="MALE">
             <persName>Güldenstern</persName>
+            <idno type="wikidata">Q64145625</idno>
           </person>
           <person xml:id="erster_schauspieler" sex="MALE">
             <persName>Erster Schauspieler</persName>
@@ -134,11 +150,13 @@
           <person xml:id="lucianus" sex="MALE">
             <persName>Lucianus</persName>
           </person>
-          <person xml:id="fortinbras" sex="MALE" ana="http://www.wikidata.org/entity/Q2568064">
+          <person xml:id="fortinbras" sex="MALE">
             <persName>Fortinbras</persName>
+            <idno type="wikidata">Q2568064</idno>
           </person>
-          <person xml:id="hauptmann" sex="MALE" ana="http://www.wikidata.org/entity/Q64145643">
+          <person xml:id="hauptmann" sex="MALE">
             <persName>Ein Hauptmann</persName>
+            <idno type="wikidata">Q64145643</idno>
           </person>
           <person xml:id="edelmann_iv-5" sex="MALE">
             <persName>Ein Edelmann (IV/5)</persName>
@@ -167,8 +185,9 @@
           <personGrp xml:id="gefolge" sex="UNKNOWN">
             <name>Gefolge</name>
           </personGrp>
-          <person xml:id="osrick" sex="MALE" ana="http://www.wikidata.org/entity/Q11801381">
+          <person xml:id="osrick" sex="MALE">
             <persName>Osrick</persName>
+            <idno type="wikidata">Q11801381</idno>
           </person>
           <person xml:id="edelmann_v-2" sex="MALE">
             <persName>Ein Edelmann (V/2)</persName>

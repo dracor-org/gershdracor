@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000011" xml:lang="de">
@@ -72,8 +72,9 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="schaal" sex="MALE" ana="http://www.wikidata.org/entity/Q18390753">
+          <person xml:id="schaal" sex="MALE">
             <persName>Schaal</persName>
+            <idno type="wikidata">Q18390753</idno>
           </person>
           <person xml:id="schmaechtig" sex="MALE">
             <persName>Schmächtig</persName>
@@ -84,17 +85,21 @@
           <person xml:id="page" sex="MALE">
             <persName>Herr Page</persName>
           </person>
-          <person xml:id="falstaff" sex="MALE" ana="http://www.wikidata.org/entity/Q1233109">
+          <person xml:id="falstaff" sex="MALE">
             <persName>Sir John Falstaff</persName>
+            <idno type="wikidata">Q1233109</idno>
           </person>
-          <person xml:id="bardolph" sex="MALE" ana="http://www.wikidata.org/entity/Q16200730">
+          <person xml:id="bardolph" sex="MALE">
             <persName>Bardolph</persName>
+            <idno type="wikidata">Q16200730</idno>
           </person>
-          <person xml:id="pistol" sex="MALE" ana="http://www.wikidata.org/entity/Q16932862">
+          <person xml:id="pistol" sex="MALE">
             <persName>Pistol</persName>
+            <idno type="wikidata">Q16932862</idno>
           </person>
-          <person xml:id="nym" sex="MALE" ana="http://www.wikidata.org/entity/Q18752823">
+          <person xml:id="nym" sex="MALE">
             <persName>Nym</persName>
+            <idno type="wikidata">Q18752823</idno>
           </person>
           <person xml:id="simpel" sex="MALE">
             <persName>Simpel</persName>
@@ -105,8 +110,9 @@
           <person xml:id="wirt" sex="MALE">
             <persName>Der Wirt zum Hosenbande</persName>
           </person>
-          <person xml:id="frau_hurtig" sex="FEMALE" ana="http://www.wikidata.org/entity/Q6880461">
+          <person xml:id="frau_hurtig" sex="FEMALE">
             <persName>Frau Hurtig</persName>
+            <idno type="wikidata">Q6880461</idno>
           </person>
           <person xml:id="rugby" sex="MALE">
             <persName>Rugby</persName>

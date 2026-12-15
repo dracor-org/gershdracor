@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000030" xml:lang="de">
@@ -72,26 +72,32 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="rodrigo" sex="MALE" ana="http://www.wikidata.org/entity/Q7356703">
+          <person xml:id="rodrigo" sex="MALE">
             <persName>Rodrigo</persName>
+            <idno type="wikidata">Q7356703</idno>
           </person>
-          <person xml:id="jago" sex="MALE" ana="http://www.wikidata.org/entity/Q1655364">
+          <person xml:id="jago" sex="MALE">
             <persName>Jago</persName>
+            <idno type="wikidata">Q1655364</idno>
           </person>
-          <person xml:id="brabantio" sex="MALE" ana="http://www.wikidata.org/entity/Q4953161">
+          <person xml:id="brabantio" sex="MALE">
             <persName>Brabantio</persName>
+            <idno type="wikidata">Q4953161</idno>
           </person>
-          <person xml:id="othello" sex="MALE" ana="http://www.wikidata.org/entity/Q1966171">
+          <person xml:id="othello" sex="MALE">
             <persName>Othello</persName>
+            <idno type="wikidata">Q1966171</idno>
           </person>
-          <person xml:id="cassio" sex="MALE" ana="http://www.wikidata.org/entity/Q6829164">
+          <person xml:id="cassio" sex="MALE">
             <persName>Cassio</persName>
+            <idno type="wikidata">Q6829164</idno>
           </person>
           <person xml:id="gerichtsdiener" sex="MALE">
             <persName>Gerichtsdiener</persName>
           </person>
-          <person xml:id="herzog" sex="MALE" ana="http://www.wikidata.org/entity/Q63115870">
+          <person xml:id="herzog" sex="MALE">
             <persName>Herzog von Venedig</persName>
+            <idno type="wikidata">Q63115870</idno>
           </person>
           <person xml:id="erster_senator" sex="MALE">
             <persName>Erster Senator</persName>
@@ -111,11 +117,13 @@
           <personGrp xml:id="alle_i-3" sex="MALE">
             <name>Alle (I/3)</name>
           </personGrp>
-          <person xml:id="desdemona" sex="FEMALE" ana="http://www.wikidata.org/entity/Q3272719">
+          <person xml:id="desdemona" sex="FEMALE">
             <persName>Desdemona</persName>
+            <idno type="wikidata">Q3272719</idno>
           </person>
-          <person xml:id="montano" sex="MALE" ana="http://www.wikidata.org/entity/Q61636065">
+          <person xml:id="montano" sex="MALE">
             <persName>Montano</persName>
+            <idno type="wikidata">Q61636065</idno>
           </person>
           <person xml:id="erster_edelmann" sex="MALE">
             <persName>Erster Edelmann</persName>
@@ -126,8 +134,9 @@
           <person xml:id="dritter_edelmann" sex="MALE">
             <persName>Dritter Edelmann</persName>
           </person>
-          <person xml:id="emilia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5371628">
+          <person xml:id="emilia" sex="FEMALE">
             <persName>Emilia</persName>
+            <idno type="wikidata">Q5371628</idno>
           </person>
           <person xml:id="herold" sex="MALE">
             <persName>Ein Herold</persName>
@@ -144,14 +153,17 @@
           <personGrp xml:id="edelleute" sex="MALE">
             <name>Edelleute</name>
           </personGrp>
-          <person xml:id="bianca" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5371628">
+          <person xml:id="bianca" sex="FEMALE">
             <persName>Bianca</persName>
+            <idno type="wikidata">Q5371628</idno>
           </person>
-          <person xml:id="lodovico" sex="MALE" ana="http://www.wikidata.org/entity/Q61636041">
+          <person xml:id="lodovico" sex="MALE">
             <persName>Lodovico</persName>
+            <idno type="wikidata">Q61636041</idno>
           </person>
-          <person xml:id="gratiano" sex="MALE" ana="http://www.wikidata.org/entity/Q61635995">
+          <person xml:id="gratiano" sex="MALE">
             <persName>Gratiano</persName>
+            <idno type="wikidata">Q61635995</idno>
           </person>
         </listPerson>
       </particDesc>

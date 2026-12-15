@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000003" xml:lang="de">
@@ -82,11 +82,13 @@
           <person xml:id="posthumus" sex="MALE">
             <persName>Leonatus Posthumus</persName>
           </person>
-          <person xml:id="imogen" sex="FEMALE" ana="http://www.wikidata.org/entity/Q6005653">
+          <person xml:id="imogen" sex="FEMALE">
             <persName>Imogen</persName>
+            <idno type="wikidata">Q6005653</idno>
           </person>
-          <person xml:id="cymbeline" sex="MALE" ana="http://www.wikidata.org/entity/Q437417">
+          <person xml:id="cymbeline" sex="MALE">
             <persName>Cymbeline</persName>
+            <idno type="wikidata">Q437417</idno>
           </person>
           <person xml:id="pisanio" sex="MALE">
             <persName>Pisanio</persName>
@@ -103,8 +105,9 @@
           <person xml:id="hofdame_i-4" sex="FEMALE">
             <persName>Hofdame (I/4)</persName>
           </person>
-          <person xml:id="jachimo" sex="MALE" ana="http://www.wikidata.org/entity/Q105969861">
+          <person xml:id="jachimo" sex="MALE">
             <persName>Jachimo</persName>
+            <idno type="wikidata">Q105969861</idno>
           </person>
           <person xml:id="philario" sex="MALE">
             <persName>Philario</persName>
@@ -130,11 +133,13 @@
           <person xml:id="bellarius" sex="MALE">
             <persName>Bellarius</persName>
           </person>
-          <person xml:id="guiderius" sex="MALE" ana="http://www.wikidata.org/entity/Q3779135">
+          <person xml:id="guiderius" sex="MALE">
             <persName>Guiderius</persName>
+            <idno type="wikidata">Q3779135</idno>
           </person>
-          <person xml:id="arviragus" sex="MALE" ana="http://www.wikidata.org/entity/Q608841">
+          <person xml:id="arviragus" sex="MALE">
             <persName>Arviragus</persName>
+            <idno type="wikidata">Q608841</idno>
           </person>
           <person xml:id="diener" sex="MALE">
             <persName>Ein Diener</persName>
@@ -184,8 +189,9 @@
           <person xml:id="zweiter_bruder" sex="MALE">
             <persName>Zweiter Bruder</persName>
           </person>
-          <person xml:id="jupiter" sex="MALE" ana="http://www.wikidata.org/entity/Q4649">
+          <person xml:id="jupiter" sex="MALE">
             <persName>Jupiter</persName>
+            <idno type="wikidata">Q4649</idno>
           </person>
           <person xml:id="bote_v-4" sex="MALE">
             <persName>Ein Bote (V/4)</persName>

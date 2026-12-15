@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000036" xml:lang="de">
@@ -78,23 +78,29 @@
           <person xml:id="bote" sex="MALE">
             <persName>Bote</persName>
           </person>
-          <person xml:id="beatrice" sex="FEMALE" ana="http://www.wikidata.org/entity/Q97156756">
+          <person xml:id="beatrice" sex="FEMALE">
             <persName>Beatrice</persName>
+            <idno type="wikidata">Q97156756</idno>
           </person>
-          <person xml:id="hero" sex="FEMALE" ana="http://www.wikidata.org/entity/Q108757945">
+          <person xml:id="hero" sex="FEMALE">
             <persName>Hero</persName>
+            <idno type="wikidata">Q108757945</idno>
           </person>
-          <person xml:id="don_pedro" sex="MALE" ana="http://www.wikidata.org/entity/Q5293299">
+          <person xml:id="don_pedro" sex="MALE">
             <persName>Don Pedro</persName>
+            <idno type="wikidata">Q5293299</idno>
           </person>
-          <person xml:id="benedikt" sex="MALE" ana="http://www.wikidata.org/entity/Q125374100">
+          <person xml:id="benedikt" sex="MALE">
             <persName>Benedikt</persName>
+            <idno type="wikidata">Q125374100</idno>
           </person>
-          <person xml:id="don_juan" sex="MALE" ana="http://www.wikidata.org/entity/Q125374125">
+          <person xml:id="don_juan" sex="MALE">
             <persName>Don Juan</persName>
+            <idno type="wikidata">Q125374125</idno>
           </person>
-          <person xml:id="claudio" sex="MALE" ana="http://www.wikidata.org/entity/Q125374118">
+          <person xml:id="claudio" sex="MALE">
             <persName>Claudio</persName>
+            <idno type="wikidata">Q125374118</idno>
           </person>
           <person xml:id="antonio" sex="MALE">
             <persName>Antonio</persName>
@@ -105,8 +111,9 @@
           <person xml:id="borachio" sex="MALE">
             <persName>Borachio</persName>
           </person>
-          <person xml:id="margareta" sex="FEMALE" ana="http://www.wikidata.org/entity/Q26904362">
+          <person xml:id="margareta" sex="FEMALE">
             <persName>Margareta</persName>
+            <idno type="wikidata">Q26904362</idno>
           </person>
           <person xml:id="balthasar" sex="MALE">
             <persName>Balthasar</persName>
@@ -117,8 +124,9 @@
           <person xml:id="page" sex="MALE">
             <persName>Page</persName>
           </person>
-          <person xml:id="holzapfel" sex="MALE" ana="http://www.wikidata.org/entity/Q5288312">
+          <person xml:id="holzapfel" sex="MALE">
             <persName>Holzapfel</persName>
+            <idno type="wikidata">Q5288312</idno>
           </person>
           <person xml:id="schlehwein" sex="MALE">
             <persName>Schlehwein</persName>

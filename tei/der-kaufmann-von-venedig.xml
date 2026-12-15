@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000005" xml:lang="de">
@@ -71,53 +71,68 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="antonio" sex="MALE" ana="http://www.wikidata.org/entity/Q4776379">
+          <person xml:id="antonio" sex="MALE">
             <persName>Antonio</persName>
+            <idno type="wikidata">Q4776379</idno>
           </person>
-          <person xml:id="salarino" sex="MALE" ana="http://www.wikidata.org/entity/Q64145704">
+          <person xml:id="salarino" sex="MALE">
             <persName>Salarino</persName>
+            <idno type="wikidata">Q64145704</idno>
           </person>
-          <person xml:id="solanio" sex="MALE" ana="http://www.wikidata.org/entity/Q64145705">
+          <person xml:id="solanio" sex="MALE">
             <persName>Solanio</persName>
+            <idno type="wikidata">Q64145705</idno>
           </person>
-          <person xml:id="bassanio" sex="MALE" ana="http://www.wikidata.org/entity/Q85745665">
+          <person xml:id="bassanio" sex="MALE">
             <persName>Bassanio</persName>
+            <idno type="wikidata">Q85745665</idno>
           </person>
-          <person xml:id="lorenzo" sex="MALE" ana="http://www.wikidata.org/entity/Q63191940">
+          <person xml:id="lorenzo" sex="MALE">
             <persName>Lorenzo</persName>
+            <idno type="wikidata">Q63191940</idno>
           </person>
-          <person xml:id="graziano" sex="MALE" ana="http://www.wikidata.org/entity/Q64145685">
+          <person xml:id="graziano" sex="MALE">
             <persName>Graziano</persName>
+            <idno type="wikidata">Q64145685</idno>
           </person>
-          <person xml:id="porzia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7231797">
+          <person xml:id="porzia" sex="FEMALE">
             <persName>Porzia</persName>
+            <idno type="wikidata">Q7231797</idno>
           </person>
-          <person xml:id="nerissa" sex="FEMALE" ana="http://www.wikidata.org/entity/Q64145686">
+          <person xml:id="nerissa" sex="FEMALE">
             <persName>Nerissa</persName>
+            <idno type="wikidata">Q64145686</idno>
           </person>
           <person xml:id="bedienter_i-2" sex="MALE">
             <persName>Ein Bedienter (I/2)</persName>
           </person>
-          <person xml:id="shylock" sex="MALE" ana="http://www.wikidata.org/entity/Q2362952">
+          <person xml:id="shylock" sex="MALE">
             <persName>Shylock</persName>
+            <idno type="wikidata">Q2362952</idno>
           </person>
-          <person xml:id="marokko" sex="MALE" ana="http://www.wikidata.org/entity/Q64145698">
+          <person xml:id="marokko" sex="MALE">
             <persName>Prinz von Marokko</persName>
+            <idno type="wikidata">Q64145698</idno>
           </person>
-          <person xml:id="lanzelot" sex="MALE" ana="http://www.wikidata.org/entity/Q64145690">
+          <person xml:id="lanzelot" sex="MALE">
             <persName>Lanzelot Gobbo</persName>
+            <idno type="wikidata">Q64145690</idno>
           </person>
-          <person xml:id="gobbo" sex="MALE" ana="http://www.wikidata.org/entity/Q64145692">
+          <person xml:id="gobbo" sex="MALE">
             <persName>Der alte Gobbo</persName>
+            <idno type="wikidata">Q64145692</idno>
           </person>
-          <person xml:id="leonardo" sex="MALE" ana="http://www.wikidata.org/entity/Q64145694">
+          <person xml:id="leonardo" sex="MALE">
             <persName>Leonardo</persName>
+            <idno type="wikidata">Q64145694</idno>
           </person>
-          <person xml:id="jessica" sex="FEMALE" ana="http://www.wikidata.org/entity/Q30612507">
+          <person xml:id="jessica" sex="FEMALE">
             <persName>Jessica</persName>
+            <idno type="wikidata">Q30612507</idno>
           </person>
-          <person xml:id="arragon" sex="MALE" ana="http://www.wikidata.org/entity/Q64145703">
+          <person xml:id="arragon" sex="MALE">
             <persName>Prinz von Arragon</persName>
+            <idno type="wikidata">Q64145703</idno>
           </person>
           <person xml:id="bedienter_ii-9" sex="MALE">
             <persName>Ein Bedienter (II/9)</persName>
@@ -125,8 +140,9 @@
           <person xml:id="bedienter_iii-1" sex="MALE">
             <persName>Ein Bedienter (III/1)</persName>
           </person>
-          <person xml:id="tubal" sex="MALE" ana="http://www.wikidata.org/entity/Q64145689">
+          <person xml:id="tubal" sex="MALE">
             <persName>Tubal</persName>
+            <idno type="wikidata">Q64145689</idno>
           </person>
           <person xml:id="erste_stimme" sex="MALE">
             <persName>Erste Stimme</persName>
@@ -137,17 +153,20 @@
           <person xml:id="salerio" sex="MALE">
             <persName>Salerio</persName>
           </person>
-          <person xml:id="balthasar" sex="MALE" ana="http://www.wikidata.org/entity/Q64145707">
+          <person xml:id="balthasar" sex="MALE">
             <persName>Balthasar</persName>
+            <idno type="wikidata">Q64145707</idno>
           </person>
-          <person xml:id="doge" sex="MALE" ana="http://www.wikidata.org/entity/Q64145696">
+          <person xml:id="doge" sex="MALE">
             <persName>Der Doge von Venedig</persName>
+            <idno type="wikidata">Q64145696</idno>
           </person>
           <person xml:id="ein_schreiber" sex="MALE">
             <persName>Ein Schreiber</persName>
           </person>
-          <person xml:id="stephano" sex="MALE" ana="http://www.wikidata.org/entity/Q64145687">
+          <person xml:id="stephano" sex="MALE">
             <persName>Stephano</persName>
+            <idno type="wikidata">Q64145687</idno>
           </person>
         </listPerson>
       </particDesc>

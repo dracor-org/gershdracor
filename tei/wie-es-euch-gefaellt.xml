@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000008" xml:lang="de">
@@ -71,8 +71,9 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="orlando" sex="MALE" ana="http://www.wikidata.org/entity/Q7103025">
+          <person xml:id="orlando" sex="MALE">
             <persName>Orlando</persName>
+            <idno type="wikidata">Q7103025</idno>
           </person>
           <person xml:id="adam" sex="MALE">
             <persName>Adam</persName>
@@ -86,14 +87,17 @@
           <person xml:id="charles" sex="MALE">
             <persName>Charles</persName>
           </person>
-          <person xml:id="celia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5057966">
+          <person xml:id="celia" sex="FEMALE">
             <persName>Celia</persName>
+            <idno type="wikidata">Q5057966</idno>
           </person>
-          <person xml:id="rosalinde" sex="FEMALE" ana="http://www.wikidata.org/entity/Q60834955">
+          <person xml:id="rosalinde" sex="FEMALE">
             <persName>Rosalinde</persName>
+            <idno type="wikidata">Q60834955</idno>
           </person>
-          <person xml:id="probstein" sex="MALE" ana="http://www.wikidata.org/entity/Q7828727">
+          <person xml:id="probstein" sex="MALE">
             <persName>Probstein</persName>
+            <idno type="wikidata">Q7828727</idno>
           </person>
           <person xml:id="le_beau" sex="MALE">
             <persName>Le Beau</persName>
@@ -122,8 +126,9 @@
           <person xml:id="silvius" sex="MALE">
             <persName>Silvius</persName>
           </person>
-          <person xml:id="jaques" sex="MALE" ana="http://www.wikidata.org/entity/Q6159398">
+          <person xml:id="jaques" sex="MALE">
             <persName>Jaques</persName>
+            <idno type="wikidata">Q6159398</idno>
           </person>
           <personGrp xml:id="alle_zusammen_ii-5" sex="MALE">
             <name>Alle zusammen (II/5)</name>
@@ -164,8 +169,9 @@
           <person xml:id="zweiter_page" sex="MALE">
             <persName>Zweiter Page</persName>
           </person>
-          <person xml:id="hymen" sex="MALE" ana="http://www.wikidata.org/entity/Q506770">
+          <person xml:id="hymen" sex="MALE">
             <persName>Hymen</persName>
+            <idno type="wikidata">Q506770</idno>
           </person>
         </listPerson>
       </particDesc>

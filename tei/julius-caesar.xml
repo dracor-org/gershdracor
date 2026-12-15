@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000015" xml:lang="de">
@@ -71,62 +71,77 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="flavius" sex="MALE" ana="http://www.wikidata.org/entity/Q3621464">
+          <person xml:id="flavius" sex="MALE">
             <persName>Flavius</persName>
+            <idno type="wikidata">Q3621464</idno>
           </person>
           <person xml:id="erster_buerger_i-1" sex="MALE">
             <persName>Erster Bürger (I/1)</persName>
           </person>
-          <person xml:id="marullus" sex="MALE" ana="http://www.wikidata.org/entity/Q3462675">
+          <person xml:id="marullus" sex="MALE">
             <persName>Marullus</persName>
+            <idno type="wikidata">Q3462675</idno>
           </person>
           <person xml:id="zweiter_buerger_i-1" sex="MALE">
             <persName>Zweiter Bürger (I/1)</persName>
           </person>
-          <person xml:id="caesar" sex="MALE" ana="http://www.wikidata.org/entity/Q1048">
+          <person xml:id="caesar" sex="MALE">
             <persName>Julius Cäsar</persName>
+            <idno type="wikidata">Q1048</idno>
           </person>
-          <person xml:id="casca" sex="MALE" ana="http://www.wikidata.org/entity/Q1243545">
+          <person xml:id="casca" sex="MALE">
             <persName>Casca</persName>
+            <idno type="wikidata">Q1243545</idno>
           </person>
-          <person xml:id="calpurnia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q235627">
+          <person xml:id="calpurnia" sex="FEMALE">
             <persName>Calpurnia</persName>
+            <idno type="wikidata">Q235627</idno>
           </person>
-          <person xml:id="antonius" sex="MALE" ana="http://www.wikidata.org/entity/Q51673">
+          <person xml:id="antonius" sex="MALE">
             <persName>Marcus Antonius</persName>
+            <idno type="wikidata">Q51673</idno>
           </person>
           <person xml:id="wahrsager" sex="MALE">
             <persName>Ein Wahrsager</persName>
           </person>
-          <person xml:id="brutus" sex="MALE" ana="http://www.wikidata.org/entity/Q172248">
+          <person xml:id="brutus" sex="MALE">
             <persName>Marcus Brutus</persName>
+            <idno type="wikidata">Q172248</idno>
           </person>
-          <person xml:id="cassius" sex="MALE" ana="http://www.wikidata.org/entity/Q207370">
+          <person xml:id="cassius" sex="MALE">
             <persName>Cassius</persName>
+            <idno type="wikidata">Q207370</idno>
           </person>
-          <person xml:id="cicero" sex="MALE" ana="http://www.wikidata.org/entity/Q1541">
+          <person xml:id="cicero" sex="MALE">
             <persName>Cicero</persName>
+            <idno type="wikidata">Q1541</idno>
           </person>
-          <person xml:id="cinna" sex="MALE" ana="http://www.wikidata.org/entity/Q646993">
+          <person xml:id="cinna" sex="MALE">
             <persName>Cinna</persName>
+            <idno type="wikidata">Q646993</idno>
           </person>
           <person xml:id="lucius" sex="MALE">
             <persName>Lucius</persName>
           </person>
-          <person xml:id="decius" sex="MALE" ana="http://www.wikidata.org/entity/Q294846">
+          <person xml:id="decius" sex="MALE">
             <persName>Decius Brutus</persName>
+            <idno type="wikidata">Q294846</idno>
           </person>
-          <person xml:id="metellus" sex="MALE" ana="http://www.wikidata.org/entity/Q1228715">
+          <person xml:id="metellus" sex="MALE">
             <persName>Metellus Cimber</persName>
+            <idno type="wikidata">Q1228715</idno>
           </person>
-          <person xml:id="trebonius" sex="MALE" ana="http://www.wikidata.org/entity/Q550560">
+          <person xml:id="trebonius" sex="MALE">
             <persName>Trebonius</persName>
+            <idno type="wikidata">Q550560</idno>
           </person>
-          <person xml:id="portia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q255448">
+          <person xml:id="portia" sex="FEMALE">
             <persName>Portia</persName>
+            <idno type="wikidata">Q255448</idno>
           </person>
-          <person xml:id="ligarius" sex="MALE" ana="http://www.wikidata.org/entity/Q773742">
+          <person xml:id="ligarius" sex="MALE">
             <persName>Ligarius</persName>
+            <idno type="wikidata">Q773742</idno>
           </person>
           <person xml:id="diener_ii-2" sex="MALE">
             <persName>Diener (II/2)</persName>
@@ -134,11 +149,13 @@
           <person xml:id="publius" sex="MALE">
             <persName>Publius</persName>
           </person>
-          <person xml:id="artemidorus" sex="MALE" ana="http://www.wikidata.org/entity/Q11906742">
+          <person xml:id="artemidorus" sex="MALE">
             <persName>Artemidorus</persName>
+            <idno type="wikidata">Q11906742</idno>
           </person>
-          <person xml:id="popilius" sex="MALE" ana="http://www.wikidata.org/entity/Q464897">
+          <person xml:id="popilius" sex="MALE">
             <persName>Popilius Lena</persName>
+            <idno type="wikidata">Q464897</idno>
           </person>
           <person xml:id="diener_iii-2" sex="MALE">
             <persName>Diener (III/2)</persName>
@@ -161,8 +178,9 @@
           <person xml:id="diener_iii-3" sex="MALE">
             <persName>Diener (III/3)</persName>
           </person>
-          <person xml:id="cinna_der_poet" sex="MALE" ana="http://www.wikidata.org/entity/Q372100">
+          <person xml:id="cinna_der_poet" sex="MALE">
             <persName>Cinna der Poet</persName>
+            <idno type="wikidata">Q372100</idno>
           </person>
           <person xml:id="erster_buerger_iii-3" sex="MALE">
             <persName>Erster Bürger (III/3)</persName>
@@ -176,11 +194,13 @@
           <person xml:id="vierter_buerger_iii-3" sex="MALE">
             <persName>Vierter Bürger (III/3)</persName>
           </person>
-          <person xml:id="octavius" sex="MALE" ana="http://www.wikidata.org/entity/Q1405">
+          <person xml:id="octavius" sex="MALE">
             <persName>Octavius Cäsar</persName>
+            <idno type="wikidata">Q1405</idno>
           </person>
-          <person xml:id="lepidus" sex="MALE" ana="http://www.wikidata.org/entity/Q105452">
+          <person xml:id="lepidus" sex="MALE">
             <persName>M. Ämilius Lepidus</persName>
+            <idno type="wikidata">Q105452</idno>
           </person>
           <person xml:id="lucilius" sex="MALE">
             <persName>Lucilius</persName>
@@ -191,14 +211,17 @@
           <person xml:id="ein_poet" sex="MALE">
             <persName>Ein Poet</persName>
           </person>
-          <person xml:id="messala" sex="MALE" ana="http://www.wikidata.org/entity/Q508117">
+          <person xml:id="messala" sex="MALE">
             <persName>Messala</persName>
+            <idno type="wikidata">Q508117</idno>
           </person>
-          <person xml:id="titinius" sex="MALE" ana="http://www.wikidata.org/entity/Q20102068">
+          <person xml:id="titinius" sex="MALE">
             <persName>Titinius</persName>
+            <idno type="wikidata">Q20102068</idno>
           </person>
-          <person xml:id="varro" sex="MALE" ana="http://www.wikidata.org/entity/Q214765">
+          <person xml:id="varro" sex="MALE">
             <persName>Varro</persName>
+            <idno type="wikidata">Q214765</idno>
           </person>
           <person xml:id="geist" sex="MALE">
             <persName>Der Geist Cäsars</persName>
@@ -209,8 +232,9 @@
           <person xml:id="bote" sex="MALE">
             <persName>Ein Bote</persName>
           </person>
-          <person xml:id="cato" sex="MALE" ana="http://www.wikidata.org/entity/Q1359509">
+          <person xml:id="cato" sex="MALE">
             <persName>Der junge Cato</persName>
+            <idno type="wikidata">Q1359509</idno>
           </person>
           <person xml:id="erster_soldat" sex="MALE">
             <persName>Erster Soldat</persName>
@@ -224,8 +248,9 @@
           <person xml:id="dardanius" sex="MALE">
             <persName>Dardanius</persName>
           </person>
-          <person xml:id="volumnius" sex="MALE" ana="http://www.wikidata.org/entity/Q7258146">
+          <person xml:id="volumnius" sex="MALE">
             <persName>Volumnius</persName>
+            <idno type="wikidata">Q7258146</idno>
           </person>
           <person xml:id="strato" sex="MALE">
             <persName>Strato</persName>

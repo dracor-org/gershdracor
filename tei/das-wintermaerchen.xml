@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000004" xml:lang="de">
@@ -79,8 +79,9 @@
           <person xml:id="polyxenes" sex="MALE">
             <persName>Polyxenes</persName>
           </person>
-          <person xml:id="leontes" sex="MALE" ana="http://www.wikidata.org/entity/Q6526741">
+          <person xml:id="leontes" sex="MALE">
             <persName>Leontes</persName>
+            <idno type="wikidata">Q6526741</idno>
           </person>
           <person xml:id="hermione" sex="FEMALE">
             <persName>Hermione</persName>
@@ -151,11 +152,13 @@
           <person xml:id="autolycus" sex="MALE">
             <persName>Autolycus</persName>
           </person>
-          <person xml:id="florizel" sex="MALE" ana="http://www.wikidata.org/entity/Q5461920">
+          <person xml:id="florizel" sex="MALE">
             <persName>Florizel</persName>
+            <idno type="wikidata">Q5461920</idno>
           </person>
-          <person xml:id="perdita" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7167694">
+          <person xml:id="perdita" sex="FEMALE">
             <persName>Perdita</persName>
+            <idno type="wikidata">Q7167694</idno>
           </person>
           <person xml:id="dorcas" sex="FEMALE">
             <persName>Dorcas</persName>

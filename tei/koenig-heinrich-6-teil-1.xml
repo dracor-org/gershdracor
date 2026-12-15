@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000019" xml:lang="de">
@@ -71,18 +71,21 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="bedford" sex="MALE" ana="http://www.wikidata.org/entity/Q348441">
+          <person xml:id="bedford" sex="MALE">
             <persName>Herzog von Bedford</persName>
+            <idno type="wikidata">Q348441</idno>
           </person>
-          <person xml:id="gloster" sex="MALE" ana="http://www.wikidata.org/entity/Q447541">
+          <person xml:id="gloster" sex="MALE">
             <persName>Herzog von Gloster</persName>
+            <idno type="wikidata">Q447541</idno>
           </person>
-          <person xml:id="exeter" sex="MALE" ana="http://www.wikidata.org/entity/Q660630">
+          <person xml:id="exeter" sex="MALE">
             <persName>Thomas Beaufort, Herzog von Exeter</persName>
+            <idno type="wikidata">Q660630</idno>
           </person>
-          <person xml:id="winchester_kardinal" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q982472">
+          <person xml:id="winchester_kardinal" sex="MALE">
             <persName>Heinrich Beaufort, Bischof von Winchester und nachmals Kardinal</persName>
+            <idno type="wikidata">Q982472</idno>
           </person>
           <person xml:id="bote_i-1" sex="MALE">
             <persName>Ein Bote (I/1)</persName>
@@ -93,20 +96,25 @@
           <person xml:id="dritter_bote" sex="MALE">
             <persName>Dritter Bote</persName>
           </person>
-          <person xml:id="karl" sex="MALE" ana="http://www.wikidata.org/entity/Q133372">
+          <person xml:id="karl" sex="MALE">
             <persName>Karl, Dauphin</persName>
+            <idno type="wikidata">Q133372</idno>
           </person>
-          <person xml:id="alencon" sex="MALE" ana="http://www.wikidata.org/entity/Q719814">
+          <person xml:id="alencon" sex="MALE">
             <persName>Herzog von Alençon</persName>
+            <idno type="wikidata">Q719814</idno>
           </person>
-          <person xml:id="reignier" sex="MALE" ana="http://www.wikidata.org/entity/Q170353">
+          <person xml:id="reignier" sex="MALE">
             <persName>Reignier, Herzog von Anjou</persName>
+            <idno type="wikidata">Q170353</idno>
           </person>
-          <person xml:id="bastard" sex="MALE" ana="http://www.wikidata.org/entity/Q503809">
+          <person xml:id="bastard" sex="MALE">
             <persName>Bastard von Orleans</persName>
+            <idno type="wikidata">Q503809</idno>
           </person>
-          <person xml:id="pucelle" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7226">
+          <person xml:id="pucelle" sex="FEMALE">
             <persName>Jeanne d'Arc, genannt La Pucelle</persName>
+            <idno type="wikidata">Q7226</idno>
           </person>
           <person xml:id="erster_waechter" sex="MALE">
             <persName>Erster Wächter</persName>
@@ -117,8 +125,9 @@
           <person xml:id="zweiter_waechter" sex="MALE">
             <persName>Zweiter Wächter</persName>
           </person>
-          <person xml:id="woodville" sex="MALE" ana="http://www.wikidata.org/entity/Q934384">
+          <person xml:id="woodville" sex="MALE">
             <persName>Woodville</persName>
+            <idno type="wikidata">Q934384</idno>
           </person>
           <person xml:id="schultheiss" sex="MALE">
             <persName>Schultheiß von London</persName>
@@ -132,14 +141,17 @@
           <person xml:id="sohn" sex="MALE">
             <persName>Der Sohn des Büchsenmeisters</persName>
           </person>
-          <person xml:id="salisbury" sex="MALE" ana="http://www.wikidata.org/entity/Q1000874">
+          <person xml:id="salisbury" sex="MALE">
             <persName>Graf von Salisbury</persName>
+            <idno type="wikidata">Q1000874</idno>
           </person>
-          <person xml:id="talbot" sex="MALE" ana="http://www.wikidata.org/entity/Q561173">
+          <person xml:id="talbot" sex="MALE">
             <persName>Lord Talbot</persName>
+            <idno type="wikidata">Q561173</idno>
           </person>
-          <person xml:id="gargrave" sex="MALE" ana="http://www.wikidata.org/entity/Q16198824">
+          <person xml:id="gargrave" sex="MALE">
             <persName>Sir Thomas Gargrave</persName>
+            <idno type="wikidata">Q16198824</idno>
           </person>
           <person xml:id="glansdale" sex="MALE">
             <persName>Sir William Glansdale</persName>
@@ -153,8 +165,9 @@
           <person xml:id="erste_schildwache" sex="MALE">
             <persName>Erste Schildwache</persName>
           </person>
-          <person xml:id="burgund" sex="MALE" ana="http://www.wikidata.org/entity/Q239337">
+          <person xml:id="burgund" sex="MALE">
             <persName>Herzog von Burgund</persName>
+            <idno type="wikidata">Q239337</idno>
           </person>
           <person xml:id="soldat" sex="MALE">
             <persName>Ein englischer Soldat</persName>
@@ -165,23 +178,28 @@
           <person xml:id="hauptmann_ii-2" sex="MALE">
             <persName>Ein Hauptmann (II/2)</persName>
           </person>
-          <person xml:id="graefin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q1254053">
+          <person xml:id="graefin" sex="FEMALE">
             <persName>Gräfin von Auvergne</persName>
+            <idno type="wikidata">Q1254053</idno>
           </person>
           <person xml:id="torwaerter" sex="MALE">
             <persName>Torwärter</persName>
           </person>
-          <person xml:id="plantagenet_york" sex="MALE" ana="http://www.wikidata.org/entity/Q312137">
+          <person xml:id="plantagenet_york" sex="MALE">
             <persName>Richard Plantagenet, nachmals Herzog von York</persName>
+            <idno type="wikidata">Q312137</idno>
           </person>
-          <person xml:id="suffolk" sex="MALE" ana="http://www.wikidata.org/entity/Q584430">
+          <person xml:id="suffolk" sex="MALE">
             <persName>Graf von Suffolk</persName>
+            <idno type="wikidata">Q584430</idno>
           </person>
-          <person xml:id="somerset" sex="MALE" ana="http://www.wikidata.org/entity/Q919338">
+          <person xml:id="somerset" sex="MALE">
             <persName>Johann Beaufort, Graf von Somerset</persName>
+            <idno type="wikidata">Q919338</idno>
           </person>
-          <person xml:id="warwick" sex="MALE" ana="http://www.wikidata.org/entity/Q592988">
+          <person xml:id="warwick" sex="MALE">
             <persName>Graf von Warwick</persName>
+            <idno type="wikidata">Q592988</idno>
           </person>
           <person xml:id="vernon" sex="MALE">
             <persName>Vernon</persName>
@@ -189,14 +207,16 @@
           <person xml:id="rechtsgelehrter" sex="MALE">
             <persName>Ein Rechtsgelehrter</persName>
           </person>
-          <person xml:id="mortimer" sex="MALE" ana="http://www.wikidata.org/entity/Q3402270">
+          <person xml:id="mortimer" sex="MALE">
             <persName>Edmund Mortimer</persName>
+            <idno type="wikidata">Q3402270</idno>
           </person>
           <person xml:id="erster_gefangenwaerter" sex="MALE">
             <persName>Erster Gefangenwärter</persName>
           </person>
-          <person xml:id="koenig_heinrich" sex="MALE" ana="http://www.wikidata.org/entity/Q160337">
+          <person xml:id="koenig_heinrich" sex="MALE">
             <persName>König Heinrich VI.</persName>
+            <idno type="wikidata">Q160337</idno>
           </person>
           <person xml:id="erster_bedienter" sex="MALE">
             <persName>Erster Bedienter</persName>
@@ -219,8 +239,9 @@
           <person xml:id="hauptmann_iii-2" sex="MALE">
             <persName>Ein Hauptmann (III/2)</persName>
           </person>
-          <person xml:id="fastolfe" sex="MALE" ana="http://www.wikidata.org/entity/Q71125">
+          <person xml:id="fastolfe" sex="MALE">
             <persName>Sir John Fastolfe</persName>
+            <idno type="wikidata">Q71125</idno>
           </person>
           <person xml:id="basset" sex="MALE">
             <persName>Basset</persName>
@@ -237,8 +258,9 @@
           <person xml:id="offizier" sex="MALE">
             <persName>Ein Offizier</persName>
           </person>
-          <person xml:id="john" sex="MALE" ana="http://www.wikidata.org/entity/Q6260178">
+          <person xml:id="john" sex="MALE">
             <persName>Johann Talbot</persName>
+            <idno type="wikidata">Q6260178</idno>
           </person>
           <person xml:id="diener" sex="MALE">
             <persName>Ein Diener</persName>
@@ -249,11 +271,13 @@
           <person xml:id="bote_v-2" sex="MALE">
             <persName>Ein Bote (V/2)</persName>
           </person>
-          <person xml:id="margareta" sex="FEMALE" ana="http://www.wikidata.org/entity/Q231145">
+          <person xml:id="margareta" sex="FEMALE">
             <persName>Margareta</persName>
+            <idno type="wikidata">Q231145</idno>
           </person>
-          <person xml:id="schaefer" sex="MALE" ana="http://www.wikidata.org/entity/Q3160219">
+          <person xml:id="schaefer" sex="MALE">
             <persName>Ein alter Schäfer, Vater der Pucelle</persName>
+            <idno type="wikidata">Q3160219</idno>
           </person>
         </listPerson>
       </particDesc>

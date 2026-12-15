@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000037" xml:lang="de">
@@ -71,8 +71,9 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="herzog" sex="MALE" ana="http://www.wikidata.org/entity/Q7104140">
+          <person xml:id="herzog" sex="MALE">
             <persName>Orsino, Herzog von Illyrien</persName>
+            <idno type="wikidata">Q7104140</idno>
           </person>
           <person xml:id="curio" sex="MALE">
             <persName>Curio</persName>
@@ -80,35 +81,43 @@
           <person xml:id="valentin" sex="MALE">
             <persName>Valentin</persName>
           </person>
-          <person xml:id="viola" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7932996">
+          <person xml:id="viola" sex="FEMALE">
             <persName>Viola</persName>
+            <idno type="wikidata">Q7932996</idno>
           </person>
           <person xml:id="schiffshauptmann" sex="MALE">
             <persName>Ein Schiffshauptmann</persName>
           </person>
-          <person xml:id="junker_tobias" sex="MALE" ana="http://www.wikidata.org/entity/Q7811769">
+          <person xml:id="junker_tobias" sex="MALE">
             <persName>Junker Tobias von Rülp</persName>
+            <idno type="wikidata">Q7811769</idno>
           </person>
-          <person xml:id="maria" sex="FEMALE" ana="http://www.wikidata.org/entity/Q6760968">
+          <person xml:id="maria" sex="FEMALE">
             <persName>Maria</persName>
+            <idno type="wikidata">Q6760968</idno>
           </person>
-          <person xml:id="junker_christoph" sex="MALE" ana="http://www.wikidata.org/entity/Q4756185">
+          <person xml:id="junker_christoph" sex="MALE">
             <persName>Junker Christoph von Bleichenwang</persName>
+            <idno type="wikidata">Q4756185</idno>
           </person>
-          <person xml:id="narr" sex="MALE" ana="http://www.wikidata.org/entity/Q5445659">
+          <person xml:id="narr" sex="MALE">
             <persName>Narr</persName>
+            <idno type="wikidata">Q5445659</idno>
           </person>
-          <person xml:id="olivia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7088017">
+          <person xml:id="olivia" sex="FEMALE">
             <persName>Olivia</persName>
+            <idno type="wikidata">Q7088017</idno>
           </person>
-          <person xml:id="malvolio" sex="MALE" ana="http://www.wikidata.org/entity/Q3844047">
+          <person xml:id="malvolio" sex="MALE">
             <persName>Malvolio</persName>
+            <idno type="wikidata">Q3844047</idno>
           </person>
           <person xml:id="antonio" sex="MALE">
             <persName>Antonio</persName>
           </person>
-          <person xml:id="sebastian" sex="MALE" ana="http://www.wikidata.org/entity/Q7442354">
+          <person xml:id="sebastian" sex="MALE">
             <persName>Sebastian</persName>
+            <idno type="wikidata">Q7442354</idno>
           </person>
           <person xml:id="fabio" sex="MALE">
             <persName>Fabio</persName>

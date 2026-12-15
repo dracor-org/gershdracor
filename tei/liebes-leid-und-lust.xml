@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000027" xml:lang="de">
@@ -81,8 +81,9 @@
           <person xml:id="dumain" sex="MALE">
             <persName>Dumain</persName>
           </person>
-          <person xml:id="biron" sex="MALE" ana="http://www.wikidata.org/entity/Q72164637">
+          <person xml:id="biron" sex="MALE">
             <persName>Biron</persName>
+            <idno type="wikidata">Q72164637</idno>
           </person>
           <person xml:id="dumm" sex="MALE">
             <persName>Dumm</persName>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000031" xml:lang="de">
@@ -69,14 +69,16 @@
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="gower" sex="MALE" ana="http://www.wikidata.org/entity/Q365133">
+          <person xml:id="gower" sex="MALE">
             <persName>Gower</persName>
+            <idno type="wikidata">Q365133</idno>
           </person>
           <person xml:id="antiochus" sex="MALE">
             <persName>Antiochus</persName>
           </person>
-          <person xml:id="perikles" sex="MALE" ana="http://www.wikidata.org/entity/Q121143329">
+          <person xml:id="perikles" sex="MALE">
             <persName>Perikles</persName>
+            <idno type="wikidata">Q121143329</idno>
           </person>
           <person xml:id="die_tochter" sex="FEMALE">
             <persName>Die Tochter des Antiochus</persName>
