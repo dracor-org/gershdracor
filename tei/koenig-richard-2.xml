@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000025" xml:lang="de">
@@ -49,38 +49,54 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">König Richard II.</title> In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">3</biblScope>:
-          Historien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="89" to="177">89–177</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">König Richard II.</title>
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">3</biblScope>: Historien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="89" to="177">89–177</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q649562</idno></bibl>
+        <listEvent>
+          <event type="print" when="1799">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="koenig_richard" sex="MALE" ana="http://www.wikidata.org/entity/Q81000">
+          <person xml:id="koenig_richard" sex="MALE">
             <persName>König Richard II.</persName>
+            <idno type="wikidata">Q81000</idno>
           </person>
-          <person xml:id="gaunt" sex="MALE" ana="http://www.wikidata.org/entity/Q193752">
+          <person xml:id="gaunt" sex="MALE">
             <persName>Johann von Gaunt</persName>
+            <idno type="wikidata">Q193752</idno>
           </person>
-          <person xml:id="bolingbroke" sex="MALE" ana="http://www.wikidata.org/entity/Q161866">
+          <person xml:id="bolingbroke" sex="MALE">
             <persName>Heinrich, mit dem Zunamen Bolingbroke, Herzog von Hereford</persName>
+            <idno type="wikidata">Q161866</idno>
           </person>
-          <person xml:id="norfolk" sex="MALE" ana="http://www.wikidata.org/entity/Q711992">
+          <person xml:id="norfolk" sex="MALE">
             <persName>Mowbray, Herzog von Norfolk</persName>
+            <idno type="wikidata">Q711992</idno>
           </person>
-          <person xml:id="herzogin_von_gloster" sex="FEMALE"
-            ana="http://www.wikidata.org/entity/Q2548323">
+          <person xml:id="herzogin_von_gloster" sex="FEMALE">
             <persName>Herzogin von Gloster</persName>
+            <idno type="wikidata">Q2548323</idno>
           </person>
           <person xml:id="lord_marschall" sex="MALE">
             <persName>Lord Marschall</persName>
           </person>
-          <person xml:id="aumerle" sex="MALE" ana="http://www.wikidata.org/entity/Q452639">
+          <person xml:id="aumerle" sex="MALE">
             <persName>Herzog von Aumerle</persName>
+            <idno type="wikidata">Q452639</idno>
           </person>
           <person xml:id="erster_herold" sex="MALE">
             <persName>Erster Herold</persName>
@@ -88,50 +104,63 @@
           <person xml:id="zweiter_herold" sex="MALE">
             <persName>Zweiter Herold</persName>
           </person>
-          <person xml:id="green" sex="MALE" ana="http://www.wikidata.org/entity/Q5722188">
+          <person xml:id="green" sex="MALE">
             <persName>Green</persName>
+            <idno type="wikidata">Q5722188</idno>
           </person>
-          <person xml:id="bushy" sex="MALE" ana="http://www.wikidata.org/entity/Q6224092">
+          <person xml:id="bushy" sex="MALE">
             <persName>Bushy</persName>
+            <idno type="wikidata">Q6224092</idno>
           </person>
-          <person xml:id="york" sex="MALE" ana="http://www.wikidata.org/entity/Q305002">
+          <person xml:id="york" sex="MALE">
             <persName>Edmund von Langley, Herzog von York</persName>
+            <idno type="wikidata">Q305002</idno>
           </person>
-          <person xml:id="koenigin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q170202">
+          <person xml:id="koenigin" sex="FEMALE">
             <persName>Die Königin</persName>
+            <idno type="wikidata">Q170202</idno>
           </person>
-          <person xml:id="northumberland" sex="MALE" ana="http://www.wikidata.org/entity/Q1398378">
+          <person xml:id="northumberland" sex="MALE">
             <persName>Graf von Northumberland</persName>
+            <idno type="wikidata">Q1398378</idno>
           </person>
-          <person xml:id="ross" sex="MALE" ana="http://www.wikidata.org/entity/Q8020820">
+          <person xml:id="ross" sex="MALE">
             <persName>Lord Ross</persName>
+            <idno type="wikidata">Q8020820</idno>
           </person>
-          <person xml:id="willoughby" sex="MALE" ana="http://www.wikidata.org/entity/Q2581065">
+          <person xml:id="willoughby" sex="MALE">
             <persName>Lord Willoughby</persName>
+            <idno type="wikidata">Q2581065</idno>
           </person>
           <person xml:id="bedienter_ii-3" sex="MALE">
             <persName>Ein Bedienter (II/3)</persName>
           </person>
-          <person xml:id="bagot" sex="MALE" ana="http://www.wikidata.org/entity/Q8004925">
+          <person xml:id="bagot" sex="MALE">
             <persName>Bagot</persName>
+            <idno type="wikidata">Q8004925</idno>
           </person>
-          <person xml:id="percy" sex="MALE" ana="http://www.wikidata.org/entity/Q471421">
+          <person xml:id="percy" sex="MALE">
             <persName>Heinrich Percy</persName>
+            <idno type="wikidata">Q471421</idno>
           </person>
-          <person xml:id="berkley" sex="MALE" ana="http://www.wikidata.org/entity/Q7795453">
+          <person xml:id="berkley" sex="MALE">
             <persName>Graf Berkley</persName>
+            <idno type="wikidata">Q7795453</idno>
           </person>
           <person xml:id="hauptmann" sex="MALE">
             <persName>Der Hauptmann einer Schar von Wallisern</persName>
           </person>
-          <person xml:id="salisbury" sex="MALE" ana="http://www.wikidata.org/entity/Q3020313">
+          <person xml:id="salisbury" sex="MALE">
             <persName>Graf von Salisbury</persName>
+            <idno type="wikidata">Q3020313</idno>
           </person>
-          <person xml:id="carlisle" sex="MALE" ana="http://www.wikidata.org/entity/Q7792397">
+          <person xml:id="carlisle" sex="MALE">
             <persName>Bischof von Carlisle</persName>
+            <idno type="wikidata">Q7792397</idno>
           </person>
-          <person xml:id="scroop" sex="MALE" ana="http://www.wikidata.org/entity/Q27493894">
+          <person xml:id="scroop" sex="MALE">
             <persName>Sir Stephen Scroop</persName>
+            <idno type="wikidata">Q27493894</idno>
           </person>
           <person xml:id="erstes_fraeulein" sex="FEMALE">
             <persName>Erstes Fräulein</persName>
@@ -142,21 +171,23 @@
           <person xml:id="erster_geselle" sex="MALE">
             <persName>Erster Geselle</persName>
           </person>
-          <person xml:id="fitzwater" sex="MALE" ana="http://www.wikidata.org/entity/Q18811357">
+          <person xml:id="fitzwater" sex="MALE">
             <persName>Lord Fitzwater</persName>
+            <idno type="wikidata">Q18811357</idno>
           </person>
           <person xml:id="ein_lord" sex="MALE">
             <persName>Ein Lord</persName>
           </person>
-          <person xml:id="surrey" sex="MALE" ana="http://www.wikidata.org/entity/Q2501872">
+          <person xml:id="surrey" sex="MALE">
             <persName>Herzog von Surrey</persName>
+            <idno type="wikidata">Q2501872</idno>
           </person>
           <person xml:id="abt">
             <persName>Abt von Westminster</persName>
           </person>
-          <person xml:id="herzogin_von_york" sex="FEMALE"
-            ana="http://www.wikidata.org/entity/Q434485">
+          <person xml:id="herzogin_von_york" sex="FEMALE">
             <persName>Herzogin von York</persName>
+            <idno type="wikidata">Q434485</idno>
           </person>
           <person xml:id="exton" sex="MALE">
             <persName>Sir Pierce von Exton</persName>
@@ -180,17 +211,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1799">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000025"
-        passive="http://www.wikidata.org/entity/Q649562"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="89"/>
     <front>

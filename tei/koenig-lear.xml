@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000024" xml:lang="de">
@@ -50,13 +50,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">König Lear</title>. In: <title
-            level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von <editor>Anselm
-            Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>: Tragödien. <edition>3.
-            Auflage</edition>. <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
-            <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="497" to="604"
-          >497–604</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">König Lear</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="497" to="604">497–604</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q181598</idno></bibl>
+        <listEvent>
+          <event type="print" when="1832">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -68,20 +78,25 @@
           <person xml:id="gloster" sex="MALE">
             <persName>Graf von Gloster</persName>
           </person>
-          <person xml:id="edmund" sex="MALE" ana="http://www.wikidata.org/entity/Q5339222">
+          <person xml:id="edmund" sex="MALE">
             <persName>Edmund</persName>
+            <idno type="wikidata">Q5339222</idno>
           </person>
-          <person xml:id="lear" sex="MALE" ana="http://www.wikidata.org/entity/Q28469410">
+          <person xml:id="lear" sex="MALE">
             <persName>Lear, König von Britannien</persName>
+            <idno type="wikidata">Q28469410</idno>
           </person>
-          <person xml:id="goneril" sex="FEMALE" ana="http://www.wikidata.org/entity/Q16385853">
+          <person xml:id="goneril" sex="FEMALE">
             <persName>Goneril</persName>
+            <idno type="wikidata">Q16385853</idno>
           </person>
-          <person xml:id="cordelia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5169921">
+          <person xml:id="cordelia" sex="FEMALE">
             <persName>Cordelia</persName>
+            <idno type="wikidata">Q5169921</idno>
           </person>
-          <person xml:id="regan" sex="FEMALE" ana="http://www.wikidata.org/entity/Q7307943">
+          <person xml:id="regan" sex="FEMALE">
             <persName>Regan</persName>
+            <idno type="wikidata">Q7307943</idno>
           </person>
           <person xml:id="albanien" sex="MALE">
             <persName>Herzog von Albanien</persName>
@@ -171,17 +186,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1832">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000024"
-        passive="http://www.wikidata.org/entity/Q181598"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="497"/>
     <front>

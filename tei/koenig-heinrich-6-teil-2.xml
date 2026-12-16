@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000020" xml:lang="de">
@@ -49,54 +49,74 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">König Heinrich VI. Zweiter
-            Teil</title>. In: <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben
-          von <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">3</biblScope>:
-          Historien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="585" to="687"
-          >585–687</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">König Heinrich VI. Zweiter Teil</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">3</biblScope>: Historien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="585" to="687">585–687</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q1236216</idno></bibl>
+        <listEvent>
+          <event type="print" when="1801">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="suffolk" sex="MALE" ana="http://www.wikidata.org/entity/Q584430">
+          <person xml:id="suffolk" sex="MALE">
             <persName>Herzog von Suffolk</persName>
+            <idno type="wikidata">Q584430</idno>
           </person>
-          <person xml:id="koenig_heinrich" sex="MALE" ana="http://www.wikidata.org/entity/Q160337">
+          <person xml:id="koenig_heinrich" sex="MALE">
             <persName>König Heinrich VI.</persName>
+            <idno type="wikidata">Q160337</idno>
           </person>
-          <person xml:id="margareta_koenigin" sex="FEMALE"
-            ana="http://www.wikidata.org/entity/Q231145">
+          <person xml:id="margareta_koenigin" sex="FEMALE">
             <persName>Margareta, König Heinrichs Gemahlin</persName>
+            <idno type="wikidata">Q231145</idno>
           </person>
           <personGrp xml:id="alle_i-1" sex="UNKNOWN">
             <name>Alle (I/1)</name>
           </personGrp>
-          <person xml:id="gloster" sex="MALE" ana="http://www.wikidata.org/entity/Q447541">
+          <person xml:id="gloster" sex="MALE">
             <persName>Humphrey, Herzog von Gloster</persName>
+            <idno type="wikidata">Q447541</idno>
           </person>
-          <person xml:id="kardinal_beaufort" sex="MALE" ana="http://www.wikidata.org/entity/Q982472">
+          <person xml:id="kardinal_beaufort" sex="MALE">
             <persName>Kardinal Beaufort, Bischof von Winchester</persName>
+            <idno type="wikidata">Q982472</idno>
           </person>
-          <person xml:id="salisbury" sex="MALE" ana="http://www.wikidata.org/entity/Q384856">
+          <person xml:id="salisbury" sex="MALE">
             <persName>Graf von Salisbury</persName>
+            <idno type="wikidata">Q384856</idno>
           </person>
-          <person xml:id="warwick" sex="MALE" ana="http://www.wikidata.org/entity/Q437571">
+          <person xml:id="warwick" sex="MALE">
             <persName>Graf von Warwick</persName>
+            <idno type="wikidata">Q437571</idno>
           </person>
-          <person xml:id="york" sex="MALE" ana="http://www.wikidata.org/entity/Q312137">
+          <person xml:id="york" sex="MALE">
             <persName>Richard Plantagenet, Herzog von York</persName>
+            <idno type="wikidata">Q312137</idno>
           </person>
-          <person xml:id="buckingham" sex="MALE" ana="http://www.wikidata.org/entity/Q1265605">
+          <person xml:id="buckingham" sex="MALE">
             <persName>Herzog von Buckingham</persName>
+            <idno type="wikidata">Q1265605</idno>
           </person>
-          <person xml:id="somerset" sex="MALE" ana="http://www.wikidata.org/entity/Q919338">
+          <person xml:id="somerset" sex="MALE">
             <persName>Herzog von Somerset</persName>
+            <idno type="wikidata">Q919338</idno>
           </person>
-          <person xml:id="herzogin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q25583">
+          <person xml:id="herzogin" sex="FEMALE">
             <persName>Leonora, Herzogin von Gloster</persName>
+            <idno type="wikidata">Q25583</idno>
           </person>
           <person xml:id="bote_i-2" sex="MALE">
             <persName>Ein Bote (I/2)</persName>
@@ -116,14 +136,16 @@
           <person xml:id="horner" sex="MALE">
             <persName>Thomas Horner</persName>
           </person>
-          <person xml:id="bolingbroke" sex="MALE" ana="http://www.wikidata.org/entity/Q7357881">
+          <person xml:id="bolingbroke" sex="MALE">
             <persName>Bolingbroke</persName>
+            <idno type="wikidata">Q7357881</idno>
           </person>
           <person xml:id="geist" sex="UNKNOWN">
             <persName>Geist</persName>
           </person>
-          <person xml:id="grete_jordan" sex="FEMALE" ana="http://www.wikidata.org/entity/Q1895244">
+          <person xml:id="grete_jordan" sex="FEMALE">
             <persName>Grete Jordan</persName>
+            <idno type="wikidata">Q1895244</idno>
           </person>
           <person xml:id="einwohner" sex="MALE">
             <persName>Ein Einwohner von Sankt-Albans</persName>
@@ -164,8 +186,9 @@
           <person xml:id="sheriff" sex="MALE">
             <persName>Ein Sheriff</persName>
           </person>
-          <person xml:id="stanley" sex="MALE" ana="http://www.wikidata.org/entity/Q456361">
+          <person xml:id="stanley" sex="MALE">
             <persName>Sir John Stanley</persName>
+            <idno type="wikidata">Q456361</idno>
           </person>
           <person xml:id="bote_iii-1" sex="MALE">
             <persName>Ein Bote (III/1)</persName>
@@ -206,8 +229,9 @@
           <person xml:id="johann" sex="MALE">
             <persName>Johann Holland</persName>
           </person>
-          <person xml:id="cade" sex="MALE" ana="http://www.wikidata.org/entity/Q613385">
+          <person xml:id="cade" sex="MALE">
             <persName>Hans Cade</persName>
+            <idno type="wikidata">Q613385</idno>
           </person>
           <person xml:id="maerten" sex="MALE">
             <persName>Märten der Metzger</persName>
@@ -224,15 +248,17 @@
           <person xml:id="michel" sex="MALE">
             <persName>Michel</persName>
           </person>
-          <person xml:id="stafford" sex="MALE" ana="http://www.wikidata.org/entity/Q75400614">
+          <person xml:id="stafford" sex="MALE">
             <persName>Sir Humphrey Stafford</persName>
+            <idno type="wikidata">Q75400614</idno>
           </person>
-          <person xml:id="william_stafford" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q85815750">
+          <person xml:id="william_stafford" sex="MALE">
             <persName>William Stafford</persName>
+            <idno type="wikidata">Q85815750</idno>
           </person>
-          <person xml:id="say" sex="MALE" ana="http://www.wikidata.org/entity/Q6133874">
+          <person xml:id="say" sex="MALE">
             <persName>Lord Say</persName>
+            <idno type="wikidata">Q6133874</idno>
           </person>
           <person xml:id="bote_iv-4" sex="MALE">
             <persName>Ein Bote (IV/4)</persName>
@@ -240,8 +266,9 @@
           <person xml:id="zweiter_bote" sex="MALE">
             <persName>Zweiter Bote</persName>
           </person>
-          <person xml:id="scales" sex="MALE" ana="http://www.wikidata.org/entity/Q3525715">
+          <person xml:id="scales" sex="MALE">
             <persName>Lord Scales</persName>
+            <idno type="wikidata">Q3525715</idno>
           </person>
           <person xml:id="erster_buerger" sex="MALE">
             <persName>Erster Bürger</persName>
@@ -252,23 +279,28 @@
           <person xml:id="bote_iv-7" sex="MALE">
             <persName>Ein Bote (IV/7)</persName>
           </person>
-          <person xml:id="clifford" sex="MALE" ana="http://www.wikidata.org/entity/Q7788470">
+          <person xml:id="clifford" sex="MALE">
             <persName>Lord Clifford</persName>
+            <idno type="wikidata">Q7788470</idno>
           </person>
           <person xml:id="bote_iv-9" sex="MALE">
             <persName>Ein Bote (IV/9)</persName>
           </person>
-          <person xml:id="iden" sex="MALE" ana="http://www.wikidata.org/entity/Q110622639">
+          <person xml:id="iden" sex="MALE">
             <persName>Alexander Iden</persName>
+            <idno type="wikidata">Q110622639</idno>
           </person>
-          <person xml:id="eduard" sex="MALE" ana="http://www.wikidata.org/entity/Q160341">
+          <person xml:id="eduard" sex="MALE">
             <persName>Eduard</persName>
+            <idno type="wikidata">Q160341</idno>
           </person>
-          <person xml:id="richard" sex="MALE" ana="http://www.wikidata.org/entity/Q133028">
+          <person xml:id="richard" sex="MALE">
             <persName>Richard</persName>
+            <idno type="wikidata">Q133028</idno>
           </person>
-          <person xml:id="clifford_sohn" sex="MALE" ana="http://www.wikidata.org/entity/Q647319">
+          <person xml:id="clifford_sohn" sex="MALE">
             <persName>Der junge Clifford</persName>
+            <idno type="wikidata">Q647319</idno>
           </person>
         </listPerson>
       </particDesc>
@@ -280,17 +312,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1801">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000020"
-        passive="http://www.wikidata.org/entity/Q1236216"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="585"/>
     <front>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000035" xml:lang="de">
@@ -50,28 +50,43 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Troilus und Cressida</title>. In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">2</biblScope>:
-          Komödien. Poetische Werke. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="5" to="114">5–114</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Troilus und Cressida</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">2</biblScope>: Komödien. Poetische Werke.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="5" to="114">5–114</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q183304</idno></bibl>
+        <listEvent>
+          <event type="print" when="1832">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="troilus" sex="MALE" ana="http://www.wikidata.org/entity/Q867342">
+          <person xml:id="troilus" sex="MALE">
             <persName>Troilus</persName>
+            <idno type="wikidata">Q867342</idno>
           </person>
-          <person xml:id="pandarus" sex="MALE" ana="http://www.wikidata.org/entity/Q1057384">
+          <person xml:id="pandarus" sex="MALE">
             <persName>Pandarus</persName>
+            <idno type="wikidata">Q1057384</idno>
           </person>
-          <person xml:id="aeneas" sex="MALE" ana="http://www.wikidata.org/entity/Q82732">
+          <person xml:id="aeneas" sex="MALE">
             <persName>Äneas</persName>
+            <idno type="wikidata">Q82732</idno>
           </person>
-          <person xml:id="cressida" sex="FEMALE" ana="http://www.wikidata.org/entity/Q2313920">
+          <person xml:id="cressida" sex="FEMALE">
             <persName>Cressida</persName>
+            <idno type="wikidata">Q2313920</idno>
           </person>
           <person xml:id="alexander" sex="MALE">
             <persName>Alexander</persName>
@@ -79,68 +94,86 @@
           <person xml:id="page" sex="MALE">
             <persName>Page</persName>
           </person>
-          <person xml:id="agamemnon" sex="MALE" ana="http://www.wikidata.org/entity/Q128176">
+          <person xml:id="agamemnon" sex="MALE">
             <persName>Agamemnon</persName>
+            <idno type="wikidata">Q128176</idno>
           </person>
-          <person xml:id="nestor" sex="MALE" ana="http://www.wikidata.org/entity/Q193267">
+          <person xml:id="nestor" sex="MALE">
             <persName>Nestor</persName>
+            <idno type="wikidata">Q193267</idno>
           </person>
-          <person xml:id="ulysses" sex="MALE" ana="http://www.wikidata.org/entity/Q47231">
+          <person xml:id="ulysses" sex="MALE">
             <persName>Ulysses</persName>
+            <idno type="wikidata">Q47231</idno>
           </person>
-          <person xml:id="menelaus" sex="MALE" ana="http://www.wikidata.org/entity/Q171839">
+          <person xml:id="menelaus" sex="MALE">
             <persName>Menelaus</persName>
+            <idno type="wikidata">Q171839</idno>
           </person>
-          <person xml:id="ajax" sex="MALE" ana="http://www.wikidata.org/entity/Q172725">
+          <person xml:id="ajax" sex="MALE">
             <persName>Ajax</persName>
+            <idno type="wikidata">Q172725</idno>
           </person>
-          <person xml:id="thersites" sex="MALE" ana="http://www.wikidata.org/entity/Q1045730">
+          <person xml:id="thersites" sex="MALE">
             <persName>Thersites</persName>
+            <idno type="wikidata">Q1045730</idno>
           </person>
-          <person xml:id="achilles" sex="MALE" ana="http://www.wikidata.org/entity/Q41746">
+          <person xml:id="achilles" sex="MALE">
             <persName>Achilles</persName>
+            <idno type="wikidata">Q41746</idno>
           </person>
-          <person xml:id="patroklus" sex="MALE" ana="http://www.wikidata.org/entity/Q186271">
+          <person xml:id="patroklus" sex="MALE">
             <persName>Patroklus</persName>
+            <idno type="wikidata">Q186271</idno>
           </person>
-          <person xml:id="priamus" sex="MALE" ana="http://www.wikidata.org/entity/Q170473">
+          <person xml:id="priamus" sex="MALE">
             <persName>Priamus</persName>
+            <idno type="wikidata">Q170473</idno>
           </person>
-          <person xml:id="hektor" sex="MALE" ana="http://www.wikidata.org/entity/Q159666">
+          <person xml:id="hektor" sex="MALE">
             <persName>Hektor</persName>
+            <idno type="wikidata">Q159666</idno>
           </person>
-          <person xml:id="helenus" sex="MALE" ana="http://www.wikidata.org/entity/Q729332">
+          <person xml:id="helenus" sex="MALE">
             <persName>Helenus</persName>
+            <idno type="wikidata">Q729332</idno>
           </person>
-          <person xml:id="kassandra" sex="FEMALE" ana="http://www.wikidata.org/entity/Q170779">
+          <person xml:id="kassandra" sex="FEMALE">
             <persName>Kassandra</persName>
+            <idno type="wikidata">Q170779</idno>
           </person>
-          <person xml:id="paris" sex="MALE" ana="http://www.wikidata.org/entity/Q167646">
+          <person xml:id="paris" sex="MALE">
             <persName>Paris</persName>
+            <idno type="wikidata">Q167646</idno>
           </person>
-          <person xml:id="diomedes" sex="MALE" ana="http://www.wikidata.org/entity/Q208256">
+          <person xml:id="diomedes" sex="MALE">
             <persName>Diomedes</persName>
+            <idno type="wikidata">Q208256</idno>
           </person>
           <person xml:id="diener_iii-1" sex="MALE">
             <persName>Ein Diener (III/1)</persName>
           </person>
-          <person xml:id="helena" sex="FEMALE" ana="http://www.wikidata.org/entity/Q164061">
+          <person xml:id="helena" sex="FEMALE">
             <persName>Helena</persName>
+            <idno type="wikidata">Q164061</idno>
           </person>
           <person xml:id="diener_iii-2" sex="MALE">
             <persName>Ein Diener (III/2)</persName>
           </person>
-          <person xml:id="kalchas" sex="MALE" ana="http://www.wikidata.org/entity/Q725527">
+          <person xml:id="kalchas" sex="MALE">
             <persName>Kalchas</persName>
+            <idno type="wikidata">Q725527</idno>
           </person>
-          <person xml:id="deiphobus" sex="MALE" ana="http://www.wikidata.org/entity/Q736813">
+          <person xml:id="deiphobus" sex="MALE">
             <persName>Deiphobus</persName>
+            <idno type="wikidata">Q736813</idno>
           </person>
           <personGrp xml:id="alle_iv-5" sex="MALE">
             <name>Alle (IV/5)</name>
           </personGrp>
-          <person xml:id="andromache" sex="FEMALE" ana="http://www.wikidata.org/entity/Q19376">
+          <person xml:id="andromache" sex="FEMALE">
             <persName>Andromache</persName>
+            <idno type="wikidata">Q19376</idno>
           </person>
           <person xml:id="diener_v-5" sex="MALE">
             <persName>Ein Diener (V/5)</persName>
@@ -167,17 +200,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1832">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000035"
-        passive="http://www.wikidata.org/entity/Q183304"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="5"/>
     <front>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000038" xml:lang="de">
@@ -56,13 +56,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>John Fletcher (und [Philip] Massinger)</author>: <title level="a">Die beiden edlen
-            Vettern</title>. In: <title level="s">Die Englische Bühne zu Shakespeare's Zeit. Zwölf
-            Dramen seiner Zeitgenossen.</title> Uebersetzt von <editor role="translator">F[erdinand]
-            A[dolph] Gelbcke</editor>. Mit Einleitungen von <editor role="preface">Robert
-            Boyle</editor>. <biblScope unit="volume">Dritter Theil</biblScope>.
-            <pubPlace>Leipzig</pubPlace>: <publisher>F.A. Brockhaus</publisher>
-          <date>1890</date>, S. <biblScope unit="page" from="1" to="105">1–105</biblScope>.</bibl>
+          <author>John Fletcher (und [Philip] Massinger)</author>:
+          <title level="a">Die beiden edlen Vettern</title>.
+          In: <title level="s">Die Englische Bühne zu Shakespeare's Zeit. Zwölf Dramen seiner Zeitgenossen.</title>
+          Uebersetzt von <editor role="translator">F[erdinand] A[dolph] Gelbcke</editor>.
+          Mit Einleitungen von <editor role="preface">Robert Boyle</editor>.
+          <biblScope unit="volume">Dritter Theil</biblScope>.
+          <pubPlace>Leipzig</pubPlace>:
+          <publisher>F.A. Brockhaus</publisher>
+          <date>1890</date>,
+          S. <biblScope unit="page" from="1" to="105">1–105</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q53590</idno></bibl>
+        <listEvent>
+          <event type="print" when="1890">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -80,17 +90,20 @@
           <person xml:id="dritte_koenigin" sex="FEMALE">
             <persName>Dritte Königin</persName>
           </person>
-          <person xml:id="theseus" sex="MALE" ana="http://www.wikidata.org/entity/Q1320718">
+          <person xml:id="theseus" sex="MALE">
             <persName>Theseus</persName>
+            <idno type="wikidata">Q1320718</idno>
           </person>
-          <person xml:id="hippolyta" sex="FEMALE" ana="http://www.wikidata.org/entity/Q210303">
+          <person xml:id="hippolyta" sex="FEMALE">
             <persName>Hippolyta</persName>
+            <idno type="wikidata">Q210303</idno>
           </person>
           <person xml:id="emilia" sex="FEMALE">
             <persName>Emilia</persName>
           </person>
-          <person xml:id="pirithous" sex="MALE" ana="http://www.wikidata.org/entity/Q502156">
+          <person xml:id="pirithous" sex="MALE">
             <persName>Pirithous</persName>
+            <idno type="wikidata">Q502156</idno>
           </person>
           <person xml:id="arcites" sex="MALE">
             <persName>Arcites</persName>
@@ -198,17 +211,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1890">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000038"
-        passive="http://www.wikidata.org/entity/Q53590"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="1"/>
     <front>

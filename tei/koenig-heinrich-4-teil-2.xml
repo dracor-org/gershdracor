@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000017" xml:lang="de">
@@ -49,13 +49,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">König Heinrich IV. Zweiter
-            Teil</title>. In: <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben
-          von <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">3</biblScope>:
-          Historien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="277" to="384"
-          >277–384</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">König Heinrich IV. Zweiter Teil</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">3</biblScope>: Historien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="277" to="384">277–384</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q1232349</idno></bibl>
+        <listEvent>
+          <event type="print" when="1800">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -64,14 +74,16 @@
           <person xml:id="geruecht" sex="UNKNOWN">
             <persName>Gerücht</persName>
           </person>
-          <person xml:id="lord_bardolph" sex="MALE" ana="http://www.wikidata.org/entity/Q7787379">
+          <person xml:id="lord_bardolph" sex="MALE">
             <persName>Lord Bardolph</persName>
+            <idno type="wikidata">Q7787379</idno>
           </person>
           <person xml:id="pfoertner" sex="MALE">
             <persName>Pförtner</persName>
           </person>
-          <person xml:id="northumberland" sex="MALE" ana="http://www.wikidata.org/entity/Q1398378">
+          <person xml:id="northumberland" sex="MALE">
             <persName>Graf von Northumberland</persName>
+            <idno type="wikidata">Q1398378</idno>
           </person>
           <person xml:id="travers" sex="MALE">
             <persName>Travers</persName>
@@ -79,8 +91,9 @@
           <person xml:id="morton" sex="MALE">
             <persName>Morton</persName>
           </person>
-          <person xml:id="falstaff" sex="MALE" ana="http://www.wikidata.org/entity/Q1233109">
+          <person xml:id="falstaff" sex="MALE">
             <persName>Sir John Falstaff</persName>
+            <idno type="wikidata">Q1233109</idno>
           </person>
           <person xml:id="page" sex="MALE">
             <persName>Ein Page</persName>
@@ -91,17 +104,21 @@
           <person xml:id="unterbeamter" sex="MALE">
             <persName>Ein Unterbeamter</persName>
           </person>
-          <person xml:id="erzbischof" sex="MALE" ana="http://www.wikidata.org/entity/Q3431392">
+          <person xml:id="erzbischof" sex="MALE">
             <persName>Scroop, Erzbischof von York</persName>
+            <idno type="wikidata">Q3431392</idno>
           </person>
-          <person xml:id="mowbray" sex="MALE" ana="http://www.wikidata.org/entity/Q6739909">
+          <person xml:id="mowbray" sex="MALE">
             <persName>Lord Mowbray</persName>
+            <idno type="wikidata">Q6739909</idno>
           </person>
-          <person xml:id="hastings" sex="MALE" ana="http://www.wikidata.org/entity/Q18762059">
+          <person xml:id="hastings" sex="MALE">
             <persName>Lord Hastings</persName>
+            <idno type="wikidata">Q18762059</idno>
           </person>
-          <person xml:id="wirtin" sex="FEMALE" ana="http://www.wikidata.org/entity/Q6880461">
+          <person xml:id="wirtin" sex="FEMALE">
             <persName>Frau Hurtig (Wirtin)</persName>
+            <idno type="wikidata">Q6880461</idno>
           </person>
           <person xml:id="klaue" sex="MALE">
             <persName>Klaue</persName>
@@ -112,21 +129,24 @@
           <person xml:id="gower" sex="MALE">
             <persName>Gower</persName>
           </person>
-          <person xml:id="prinz_heinrich_koenig" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q131581">
+          <person xml:id="prinz_heinrich_koenig" sex="MALE">
             <persName>Prinz Heinrich von Wales/Heinrich V.</persName>
+            <idno type="wikidata">Q131581</idno>
           </person>
-          <person xml:id="poins" sex="MALE" ana="http://www.wikidata.org/entity/Q18752824">
+          <person xml:id="poins" sex="MALE">
             <persName>Poins</persName>
+            <idno type="wikidata">Q18752824</idno>
           </person>
-          <person xml:id="bardolph" sex="MALE" ana="http://www.wikidata.org/entity/Q16200730">
+          <person xml:id="bardolph" sex="MALE">
             <persName>Bardolph</persName>
+            <idno type="wikidata">Q16200730</idno>
           </person>
           <person xml:id="lady_northumberland" sex="FEMALE">
             <persName>Lady Northumberland</persName>
           </person>
-          <person xml:id="lady_percy" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5363245">
+          <person xml:id="lady_percy" sex="FEMALE">
             <persName>Lady Percy</persName>
+            <idno type="wikidata">Q5363245</idno>
           </person>
           <person xml:id="erster_kuefer" sex="MALE">
             <persName>Erster Küfer</persName>
@@ -134,26 +154,31 @@
           <person xml:id="zweiter_kuefer" sex="MALE">
             <persName>Zweiter Küfer</persName>
           </person>
-          <person xml:id="dortchen" sex="FEMALE" ana="http://www.wikidata.org/entity/Q18211594">
+          <person xml:id="dortchen" sex="FEMALE">
             <persName>Dortchen Lakenreißer</persName>
+            <idno type="wikidata">Q18211594</idno>
           </person>
           <person xml:id="kuefer" sex="MALE">
             <persName>Ein Küfer</persName>
           </person>
-          <person xml:id="pistol" sex="MALE" ana="http://www.wikidata.org/entity/Q16932862">
+          <person xml:id="pistol" sex="MALE">
             <persName>Pistol</persName>
+            <idno type="wikidata">Q16932862</idno>
           </person>
           <person xml:id="peto" sex="MALE">
             <persName>Peto</persName>
           </person>
-          <person xml:id="koenig_heinrich" sex="MALE" ana="http://www.wikidata.org/entity/Q161866">
+          <person xml:id="koenig_heinrich" sex="MALE">
             <persName>König Heinrich IV.</persName>
+            <idno type="wikidata">Q161866</idno>
           </person>
-          <person xml:id="warwick" sex="MALE" ana="http://www.wikidata.org/entity/Q592988">
+          <person xml:id="warwick" sex="MALE">
             <persName>Graf von Warwick</persName>
+            <idno type="wikidata">Q592988</idno>
           </person>
-          <person xml:id="schaal" sex="MALE" ana="http://www.wikidata.org/entity/Q18390753">
+          <person xml:id="schaal" sex="MALE">
             <persName>Schaal</persName>
+            <idno type="wikidata">Q18390753</idno>
           </person>
           <person xml:id="stille" sex="MALE">
             <persName>Stille</persName>
@@ -176,20 +201,24 @@
           <person xml:id="bote" sex="MALE">
             <persName>Ein Bote</persName>
           </person>
-          <person xml:id="westmoreland" sex="MALE" ana="http://www.wikidata.org/entity/Q1972589">
+          <person xml:id="westmoreland" sex="MALE">
             <persName>Graf von Westmoreland</persName>
+            <idno type="wikidata">Q1972589</idno>
           </person>
-          <person xml:id="prinz_johann" sex="MALE" ana="http://www.wikidata.org/entity/Q348441">
+          <person xml:id="prinz_johann" sex="MALE">
             <persName>Prinz Johann von Lancaster</persName>
+            <idno type="wikidata">Q348441</idno>
           </person>
           <person xml:id="colevile" sex="MALE">
             <persName>Sir John Colevile</persName>
           </person>
-          <person xml:id="prinz_humphrey" sex="MALE" ana="http://www.wikidata.org/entity/Q447541">
+          <person xml:id="prinz_humphrey" sex="MALE">
             <persName>Prinz Humphrey von Gloster</persName>
+            <idno type="wikidata">Q447541</idno>
           </person>
-          <person xml:id="clarence" sex="MALE" ana="http://www.wikidata.org/entity/Q511869">
+          <person xml:id="clarence" sex="MALE">
             <persName>Thomas, Herzog von Clarence</persName>
+            <idno type="wikidata">Q511869</idno>
           </person>
           <person xml:id="harcourt" sex="MALE">
             <persName>Harcourt</persName>
@@ -219,17 +248,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1800">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000017"
-        passive="http://www.wikidata.org/entity/Q1232349"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="277"/>
     <front>

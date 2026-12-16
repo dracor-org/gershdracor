@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000012" xml:lang="de">
@@ -49,68 +49,94 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Ein Sommernachtstraum</title>. In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">1</biblScope>:
-          Komödien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="309" to="377"
-          >309–377</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Ein Sommernachtstraum</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">1</biblScope>: Komödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="309" to="377">309–377</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q104871</idno></bibl>
+        <listEvent>
+          <event type="print" when="1797">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="theseus" sex="MALE" ana="http://www.wikidata.org/entity/Q1320718">
+          <person xml:id="theseus" sex="MALE">
             <persName>Theseus</persName>
+            <idno type="wikidata">Q1320718</idno>
           </person>
-          <person xml:id="hippolyta" sex="FEMALE" ana="http://www.wikidata.org/entity/Q210303">
+          <person xml:id="hippolyta" sex="FEMALE">
             <persName>Hippolyta</persName>
+            <idno type="wikidata">Q210303</idno>
           </person>
-          <person xml:id="egeus" sex="MALE" ana="http://www.wikidata.org/entity/Q2250073">
+          <person xml:id="egeus" sex="MALE">
             <persName>Egeus</persName>
+            <idno type="wikidata">Q2250073</idno>
           </person>
-          <person xml:id="hermia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q3229575">
+          <person xml:id="hermia" sex="FEMALE">
             <persName>Hermia</persName>
+            <idno type="wikidata">Q3229575</idno>
           </person>
-          <person xml:id="demetrius" sex="MALE" ana="http://www.wikidata.org/entity/Q1920050">
+          <person xml:id="demetrius" sex="MALE">
             <persName>Demetrius</persName>
+            <idno type="wikidata">Q1920050</idno>
           </person>
-          <person xml:id="lysander" sex="MALE" ana="http://www.wikidata.org/entity/Q2637148">
+          <person xml:id="lysander" sex="MALE">
             <persName>Lysander</persName>
+            <idno type="wikidata">Q2637148</idno>
           </person>
-          <person xml:id="helena" sex="FEMALE" ana="http://www.wikidata.org/entity/Q2498540">
+          <person xml:id="helena" sex="FEMALE">
             <persName>Helena</persName>
+            <idno type="wikidata">Q2498540</idno>
           </person>
-          <person xml:id="squenz" sex="MALE" ana="http://www.wikidata.org/entity/Q3089658">
+          <person xml:id="squenz" sex="MALE">
             <persName>Squenz (Prolog)</persName>
+            <idno type="wikidata">Q3089658</idno>
           </person>
-          <person xml:id="zettel" sex="MALE" ana="http://www.wikidata.org/entity/Q2190927">
+          <person xml:id="zettel" sex="MALE">
             <persName>Zettel (Pyramus)</persName>
+            <idno type="wikidata">Q2190927</idno>
           </person>
-          <person xml:id="flaut" sex="MALE" ana="http://www.wikidata.org/entity/Q2538905">
+          <person xml:id="flaut" sex="MALE">
             <persName>Flaut (Thisbe)</persName>
+            <idno type="wikidata">Q2538905</idno>
           </person>
-          <person xml:id="schlucker" sex="MALE" ana="http://www.wikidata.org/entity/Q782687">
+          <person xml:id="schlucker" sex="MALE">
             <persName>Schlucker (Mond)</persName>
+            <idno type="wikidata">Q782687</idno>
           </person>
-          <person xml:id="schnauz" sex="MALE" ana="http://www.wikidata.org/entity/Q2239224">
+          <person xml:id="schnauz" sex="MALE">
             <persName>Schnauz (Wand)</persName>
+            <idno type="wikidata">Q2239224</idno>
           </person>
-          <person xml:id="schnock" sex="MALE" ana="http://www.wikidata.org/entity/Q2289762">
+          <person xml:id="schnock" sex="MALE">
             <persName>Schnock (Löwe)</persName>
+            <idno type="wikidata">Q2289762</idno>
           </person>
-          <person xml:id="droll" sex="MALE" ana="http://www.wikidata.org/entity/Q1248616">
+          <person xml:id="droll" sex="MALE">
             <persName>Droll</persName>
+            <idno type="wikidata">Q1248616</idno>
           </person>
           <person xml:id="elfe" sex="UNKNOWN">
             <persName>Elfe</persName>
           </person>
-          <person xml:id="oberon" sex="MALE" ana="http://www.wikidata.org/entity/Q1139234">
+          <person xml:id="oberon" sex="MALE">
             <persName>Oberon</persName>
+            <idno type="wikidata">Q1139234</idno>
           </person>
-          <person xml:id="titania" sex="FEMALE" ana="http://www.wikidata.org/entity/Q2332221">
+          <person xml:id="titania" sex="FEMALE">
             <persName>Titania</persName>
+            <idno type="wikidata">Q2332221</idno>
           </person>
           <person xml:id="erster_elfe" sex="UNKNOWN">
             <persName>Erster Elfe</persName>
@@ -133,8 +159,9 @@
           <person xml:id="spinnweb" sex="UNKNOWN">
             <persName>Spinnweb</persName>
           </person>
-          <person xml:id="philostrat" sex="MALE" ana="http://www.wikidata.org/entity/Q2275813">
+          <person xml:id="philostrat" sex="MALE">
             <persName>Philostrat</persName>
+            <idno type="wikidata">Q2275813</idno>
           </person>
         </listPerson>
       </particDesc>
@@ -146,17 +173,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1797">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000012"
-        passive="http://www.wikidata.org/entity/Q104871"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="309"/>
     <front>

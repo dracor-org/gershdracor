@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000001" xml:lang="de">
@@ -50,13 +50,21 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Antonius und Cleopatra</title>. In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>:
-          Tragödien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="685" to="796"
-          >685–796</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Antonius und Cleopatra</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="685" to="796">685–796</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q606830</idno></bibl>
+        <listEvent>
+          <event type="print" when="1831"><desc/></event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -65,11 +73,13 @@
           <person xml:id="philo" sex="MALE">
             <persName>Philo</persName>
           </person>
-          <person xml:id="cleopatra" sex="FEMALE" ana="http://www.wikidata.org/entity/Q635">
+          <person xml:id="cleopatra" sex="FEMALE">
             <persName>Cleopatra</persName>
+            <idno type="wikidata">Q635</idno>
           </person>
-          <person xml:id="antonius" sex="MALE" ana="http://www.wikidata.org/entity/Q51673">
+          <person xml:id="antonius" sex="MALE">
             <persName>Marcus Antonius</persName>
+            <idno type="wikidata">Q51673</idno>
           </person>
           <person xml:id="bote_i-1" sex="MALE">
             <persName>Ein Bote (I/1)</persName>
@@ -77,8 +87,9 @@
           <person xml:id="demetrius" sex="MALE">
             <persName>Demetrius</persName>
           </person>
-          <person xml:id="charmion" sex="FEMALE" ana="http://www.wikidata.org/entity/Q5086521">
+          <person xml:id="charmion" sex="FEMALE">
             <persName>Charmion</persName>
+            <idno type="wikidata">Q5086521</idno>
           </person>
           <person xml:id="alexas" sex="MALE">
             <persName>Alexas</persName>
@@ -86,8 +97,9 @@
           <person xml:id="wahrsager" sex="MALE">
             <persName>Ein Wahrsager</persName>
           </person>
-          <person xml:id="enobarbus" sex="MALE" ana="http://www.wikidata.org/entity/Q360920">
+          <person xml:id="enobarbus" sex="MALE">
             <persName>Domitius Enobarbus</persName>
+            <idno type="wikidata">Q360920</idno>
           </person>
           <person xml:id="iras" sex="FEMALE">
             <persName>Iras</persName>
@@ -104,11 +116,13 @@
           <person xml:id="zweiter_bote" sex="MALE">
             <persName>Zweiter Bote</persName>
           </person>
-          <person xml:id="caesar" sex="MALE" ana="http://www.wikidata.org/entity/Q1405">
+          <person xml:id="caesar" sex="MALE">
             <persName>Octavius Cäsar</persName>
+            <idno type="wikidata">Q1405</idno>
           </person>
-          <person xml:id="lepidus" sex="MALE" ana="http://www.wikidata.org/entity/Q105452">
+          <person xml:id="lepidus" sex="MALE">
             <persName>M. Ämilius Lepidus</persName>
+            <idno type="wikidata">Q105452</idno>
           </person>
           <person xml:id="bote_i-4" sex="MALE">
             <persName>Ein Bote (I/4)</persName>
@@ -116,8 +130,9 @@
           <person xml:id="mardian" sex="MALE">
             <persName>Mardian</persName>
           </person>
-          <person xml:id="pompejus" sex="MALE" ana="http://www.wikidata.org/entity/Q295228">
+          <person xml:id="pompejus" sex="MALE">
             <persName>Sextus Pompejus</persName>
+            <idno type="wikidata">Q295228</idno>
           </person>
           <person xml:id="menecrates" sex="MALE">
             <persName>Menecrates</persName>
@@ -125,17 +140,21 @@
           <person xml:id="varrius" sex="MALE">
             <persName>Varrius</persName>
           </person>
-          <person xml:id="menas" sex="MALE" ana="http://www.wikidata.org/entity/Q1283531">
+          <person xml:id="menas" sex="MALE">
             <persName>Menas</persName>
+            <idno type="wikidata">Q1283531</idno>
           </person>
-          <person xml:id="maecenas" sex="MALE" ana="http://www.wikidata.org/entity/Q8833">
+          <person xml:id="maecenas" sex="MALE">
             <persName>Mäcenas</persName>
+            <idno type="wikidata">Q8833</idno>
           </person>
-          <person xml:id="agrippa" sex="MALE" ana="http://www.wikidata.org/entity/Q48174">
+          <person xml:id="agrippa" sex="MALE">
             <persName>Agrippa</persName>
+            <idno type="wikidata">Q48174</idno>
           </person>
-          <person xml:id="octavia" sex="FEMALE" ana="http://www.wikidata.org/entity/Q229483">
+          <person xml:id="octavia" sex="FEMALE">
             <persName>Octavia</persName>
+            <idno type="wikidata">Q229483</idno>
           </person>
           <person xml:id="diener_ii-5" sex="MALE">
             <persName>Ein Diener (II/5)</persName>
@@ -155,8 +174,9 @@
           <person xml:id="der_knabe" sex="MALE">
             <persName>Ein Knabe (Lied)</persName>
           </person>
-          <person xml:id="ventidius" sex="MALE" ana="http://www.wikidata.org/entity/Q521552">
+          <person xml:id="ventidius" sex="MALE">
             <persName>Ventidius</persName>
+            <idno type="wikidata">Q521552</idno>
           </person>
           <person xml:id="silius" sex="MALE">
             <persName>Silius</persName>
@@ -164,8 +184,9 @@
           <person xml:id="eros" sex="MALE">
             <persName>Eros</persName>
           </person>
-          <person xml:id="canidius" sex="MALE" ana="http://www.wikidata.org/entity/Q637205">
+          <person xml:id="canidius" sex="MALE">
             <persName>Canidius</persName>
+            <idno type="wikidata">Q637205</idno>
           </person>
           <person xml:id="bote_iii-7a" sex="MALE">
             <persName>Ein Bote (III/7)</persName>
@@ -176,20 +197,24 @@
           <person xml:id="bote_iii-7b" sex="MALE">
             <persName>Ein Bote (III/7)</persName>
           </person>
-          <person xml:id="taurus" sex="MALE" ana="http://www.wikidata.org/entity/Q2331658">
+          <person xml:id="taurus" sex="MALE">
             <persName>Taurus</persName>
+            <idno type="wikidata">Q2331658</idno>
           </person>
-          <person xml:id="scarus" sex="MALE" ana="http://www.wikidata.org/entity/Q3655539">
+          <person xml:id="scarus" sex="MALE">
             <persName>Scarus</persName>
+            <idno type="wikidata">Q3655539</idno>
           </person>
           <personGrp xml:id="alle_iii-9" sex="MALE">
             <name>Alle (III/9)</name>
           </personGrp>
-          <person xml:id="dolabella" sex="MALE" ana="http://www.wikidata.org/entity/Q451597">
+          <person xml:id="dolabella" sex="MALE">
             <persName>Dolabella</persName>
+            <idno type="wikidata">Q451597</idno>
           </person>
-          <person xml:id="euphronius" sex="MALE" ana="http://www.wikidata.org/entity/Q1374191">
+          <person xml:id="euphronius" sex="MALE">
             <persName>Euphronius</persName>
+            <idno type="wikidata">Q1374191</idno>
           </person>
           <person xml:id="thyreus" sex="MALE">
             <persName>Thyreus</persName>
@@ -266,14 +291,17 @@
           <person xml:id="bote_v-1" sex="MALE">
             <persName>Ein Bote (V/1)</persName>
           </person>
-          <person xml:id="proculejus" sex="MALE" ana="http://www.wikidata.org/entity/Q1491494">
+          <person xml:id="proculejus" sex="MALE">
             <persName>Proculejus</persName>
+            <idno type="wikidata">Q1491494</idno>
           </person>
-          <person xml:id="gallus" sex="MALE" ana="http://www.wikidata.org/entity/Q8825">
+          <person xml:id="gallus" sex="MALE">
             <persName>Gallus</persName>
+            <idno type="wikidata">Q8825</idno>
           </person>
-          <person xml:id="seleucus" sex="MALE" ana="http://www.wikidata.org/entity/Q575798">
+          <person xml:id="seleucus" sex="MALE">
             <persName>Seleucus</persName>
+            <idno type="wikidata">Q575798</idno>
           </person>
           <person xml:id="soldat_v-2" sex="MALE">
             <persName>Ein Soldat (V/2)</persName>
@@ -297,17 +325,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1831">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000001"
-        passive="http://www.wikidata.org/entity/Q606830"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="685"/>
     <front>

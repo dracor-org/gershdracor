@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000033" xml:lang="de">
@@ -48,13 +48,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Timon von Athen</title>. In: <title
-            level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von <editor>Anselm
-            Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>: Tragödien. <edition>3.
-            Auflage</edition>. <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
-            <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="915" to="993"
-          >915–993</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Timon von Athen</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="915" to="993">915–993</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q284641</idno></bibl>
+        <listEvent>
+          <event type="print" when="1832">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -72,8 +82,9 @@
           <person xml:id="juwelier" sex="MALE">
             <persName>Ein Juwelier</persName>
           </person>
-          <person xml:id="timon" sex="MALE" ana="http://www.wikidata.org/entity/Q1747004">
+          <person xml:id="timon" sex="MALE">
             <persName>Timon</persName>
+            <idno type="wikidata">Q1747004</idno>
           </person>
           <person xml:id="ein_diener_des_ventidius" sex="MALE">
             <persName>Ein Diener des Ventidius</persName>
@@ -84,14 +95,16 @@
           <person xml:id="lucilius" sex="MALE">
             <persName>Lucilius</persName>
           </person>
-          <person xml:id="apemantus" sex="MALE" ana="http://www.wikidata.org/entity/Q4779338">
+          <person xml:id="apemantus" sex="MALE">
             <persName>Apemantus</persName>
+            <idno type="wikidata">Q4779338</idno>
           </person>
           <person xml:id="diener_i-1" sex="MALE">
             <persName>Ein Diener (I/1)</persName>
           </person>
-          <person xml:id="alcibiades" sex="MALE" ana="http://www.wikidata.org/entity/Q187982">
+          <person xml:id="alcibiades" sex="MALE">
             <persName>Alcibiades</persName>
+            <idno type="wikidata">Q187982</idno>
           </person>
           <person xml:id="erster_lord_i-1" sex="MALE">
             <persName>Erster Lord (I/1)</persName>
@@ -114,8 +127,9 @@
           <person xml:id="diener_i-2a" sex="MALE">
             <persName>Ein Diener (I/2)</persName>
           </person>
-          <person xml:id="cupido" sex="MALE" ana="http://www.wikidata.org/entity/Q26904354">
+          <person xml:id="cupido" sex="MALE">
             <persName>Cupido</persName>
+            <idno type="wikidata">Q26904354</idno>
           </person>
           <person xml:id="erste_dame" sex="FEMALE">
             <persName>Erste Dame</persName>
@@ -304,17 +318,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1832">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000033"
-        passive="http://www.wikidata.org/entity/Q284641"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="915"/>
     <front>

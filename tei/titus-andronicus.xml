@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000034" xml:lang="de">
@@ -50,12 +50,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Titus Andronicus</title>. In:
-            <title level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von
-            <editor>Anselm Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>:
-          Tragödien. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="5" to="82">5–82</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Titus Andronicus</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="5" to="82">5–82</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q272169</idno></bibl>
+        <listEvent>
+          <event type="print" when="1831">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -73,8 +84,9 @@
           <person xml:id="hauptmann" sex="MALE">
             <persName>Ein Hauptmann</persName>
           </person>
-          <person xml:id="titus" sex="MALE" ana="http://www.wikidata.org/entity/Q16930950">
+          <person xml:id="titus" sex="MALE">
             <persName>Titus Andronicus</persName>
+            <idno type="wikidata">Q16930950</idno>
           </person>
           <person xml:id="lucius" sex="MALE">
             <persName>Lucius</persName>
@@ -155,17 +167,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1831">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000034"
-        passive="http://www.wikidata.org/entity/Q272169"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="5"/>
     <front>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000023" xml:lang="de">
@@ -49,31 +49,47 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">König Johann</title>. In: <title
-            level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von <editor>Anselm
-            Schlösser</editor>. Band <biblScope unit="volume">3</biblScope>: Historien. <edition>3.
-            Auflage</edition>. <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
-            <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="5" to="87">5–87</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">König Johann</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">3</biblScope>: Historien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="5" to="87">5–87</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q661222</idno></bibl>
+        <listEvent>
+          <event type="print" when="1799">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
       <particDesc>
         <listPerson>
-          <person xml:id="koenig_johann" sex="MALE" ana="http://www.wikidata.org/entity/Q129308">
+          <person xml:id="koenig_johann" sex="MALE">
             <persName>König Johann</persName>
+            <idno type="wikidata">Q129308</idno>
           </person>
-          <person xml:id="chatillon" sex="MALE" ana="http://www.wikidata.org/entity/Q1388916">
+          <person xml:id="chatillon" sex="MALE">
             <persName>Chatillon</persName>
+            <idno type="wikidata">Q1388916</idno>
           </person>
-          <person xml:id="eleonore" sex="FEMALE" ana="http://www.wikidata.org/entity/Q178525">
+          <person xml:id="eleonore" sex="FEMALE">
             <persName>Eleonore</persName>
+            <idno type="wikidata">Q178525</idno>
           </person>
-          <person xml:id="essex" sex="MALE" ana="http://www.wikidata.org/entity/Q5534602">
+          <person xml:id="essex" sex="MALE">
             <persName>Geffrey Fitz-Peter, Graf von Essex</persName>
+            <idno type="wikidata">Q5534602</idno>
           </person>
-          <person xml:id="bastard" sex="MALE" ana="http://www.wikidata.org/entity/Q1405919">
+          <person xml:id="bastard" sex="MALE">
             <persName>Philipp Faulconbridge (Bastard)</persName>
+            <idno type="wikidata">Q1405919</idno>
           </person>
           <person xml:id="robert" sex="MALE">
             <persName>Robert Faulconbridge</persName>
@@ -84,23 +100,29 @@
           <person xml:id="gurney" sex="MALE">
             <persName>Jakob Gurney</persName>
           </person>
-          <person xml:id="louis" sex="MALE" ana="http://www.wikidata.org/entity/Q165284">
+          <person xml:id="louis" sex="MALE">
             <persName>Louis, der Dauphin</persName>
+            <idno type="wikidata">Q165284</idno>
           </person>
-          <person xml:id="arthur" sex="MALE" ana="http://www.wikidata.org/entity/Q363800">
+          <person xml:id="arthur" sex="MALE">
             <persName>Arthur, Herzog von Bretagne</persName>
+            <idno type="wikidata">Q363800</idno>
           </person>
-          <person xml:id="oesterreich" sex="MALE" ana="http://www.wikidata.org/entity/Q319713">
+          <person xml:id="oesterreich" sex="MALE">
             <persName>Der Erzherzog von Österreich</persName>
+            <idno type="wikidata">Q319713</idno>
           </person>
-          <person xml:id="constanze" sex="FEMALE" ana="http://www.wikidata.org/entity/Q234317">
+          <person xml:id="constanze" sex="FEMALE">
             <persName>Constanze</persName>
+            <idno type="wikidata">Q234317</idno>
           </person>
-          <person xml:id="koenig_philipp" sex="MALE" ana="http://www.wikidata.org/entity/Q34428">
+          <person xml:id="koenig_philipp" sex="MALE">
             <persName>König Philipp</persName>
+            <idno type="wikidata">Q34428</idno>
           </person>
-          <person xml:id="blanca" sex="FEMALE" ana="http://www.wikidata.org/entity/Q353">
+          <person xml:id="blanca" sex="FEMALE">
             <persName>Blanca</persName>
+            <idno type="wikidata">Q353</idno>
           </person>
           <person xml:id="erster_buerger" sex="MALE">
             <persName>Erster Bürger</persName>
@@ -111,29 +133,35 @@
           <person xml:id="englischer_herold" sex="MALE">
             <persName>Englischer Herold</persName>
           </person>
-          <person xml:id="salisbury" sex="MALE" ana="http://www.wikidata.org/entity/Q1121970">
+          <person xml:id="salisbury" sex="MALE">
             <persName>William Longsword, Graf von Salisbury</persName>
+            <idno type="wikidata">Q1121970</idno>
           </person>
-          <person xml:id="pandulpho" sex="MALE" ana="http://www.wikidata.org/entity/Q7130766">
+          <person xml:id="pandulpho" sex="MALE">
             <persName>Kardinal Pandulpho</persName>
+            <idno type="wikidata">Q7130766</idno>
           </person>
-          <person xml:id="hubert" sex="MALE" ana="http://www.wikidata.org/entity/Q1381324">
+          <person xml:id="hubert" sex="MALE">
             <persName>Hubert de Burgh</persName>
+            <idno type="wikidata">Q1381324</idno>
           </person>
           <person xml:id="erster_aufwaerter" sex="MALE">
             <persName>Erster Aufwärter</persName>
           </person>
-          <person xml:id="pembroke" sex="MALE" ana="http://www.wikidata.org/entity/Q348911">
+          <person xml:id="pembroke" sex="MALE">
             <persName>William Mareshall, Graf von Pembroke</persName>
+            <idno type="wikidata">Q348911</idno>
           </person>
           <person xml:id="bote_iv-2" sex="MALE">
             <persName>Ein Bote (IV/2)</persName>
           </person>
-          <person xml:id="peter" sex="MALE" ana="http://www.wikidata.org/entity/Q7177932">
+          <person xml:id="peter" sex="MALE">
             <persName>Peter von Pomfret</persName>
+            <idno type="wikidata">Q7177932</idno>
           </person>
-          <person xml:id="bigot" sex="MALE" ana="http://www.wikidata.org/entity/Q3438704">
+          <person xml:id="bigot" sex="MALE">
             <persName>Robert Bigot</persName>
+            <idno type="wikidata">Q3438704</idno>
           </person>
           <person xml:id="bote_v-3" sex="MALE">
             <persName>Ein Bote (V/3)</persName>
@@ -144,8 +172,9 @@
           <person xml:id="bote_v-5" sex="MALE">
             <persName>Ein Bote (V/5)</persName>
           </person>
-          <person xml:id="prinz_heinrich" sex="MALE" ana="http://www.wikidata.org/entity/Q160311">
+          <person xml:id="prinz_heinrich" sex="MALE">
             <persName>Prinz Heinrich</persName>
+            <idno type="wikidata">Q160311</idno>
           </person>
         </listPerson>
       </particDesc>
@@ -157,17 +186,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1799">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000023"
-        passive="http://www.wikidata.org/entity/Q661222"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="5"/>
     <front>

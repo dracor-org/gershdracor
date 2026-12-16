@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000028" xml:lang="de">
@@ -48,13 +48,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Macbeth</title>. In: <title
-            level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von <editor>Anselm
-            Schlösser</editor>. Band <biblScope unit="volume">4</biblScope>: Tragödien. <edition>3.
-            Auflage</edition>. <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
-            <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="605" to="683"
-          >605–683</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Macbeth</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">4</biblScope>: Tragödien.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="605" to="683">605–683</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q130283</idno></bibl>
+        <listEvent>
+          <event type="print" when="1832">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -69,47 +79,60 @@
           <person xml:id="dritte_hexe" sex="FEMALE">
             <persName>Dritte Hexe</persName>
           </person>
-          <person xml:id="duncan" sex="MALE" ana="http://www.wikidata.org/entity/Q15698348">
+          <person xml:id="duncan" sex="MALE">
             <persName>Duncan, König von Schottland</persName>
+            <idno type="wikidata">Q15698348</idno>
           </person>
-          <person xml:id="malcolm" sex="MALE" ana="http://www.wikidata.org/entity/Q16203840">
+          <person xml:id="malcolm" sex="MALE">
             <persName>Malcolm</persName>
+            <idno type="wikidata">Q16203840</idno>
           </person>
-          <person xml:id="krieger" sex="MALE" ana="http://www.wikidata.org/entity/Q64145671">
+          <person xml:id="krieger" sex="MALE">
             <persName>Ein blutender Krieger</persName>
+            <idno type="wikidata">Q64145671</idno>
           </person>
-          <person xml:id="lenox" sex="MALE" ana="http://www.wikidata.org/entity/Q64145662">
+          <person xml:id="lenox" sex="MALE">
             <persName>Lenox</persName>
+            <idno type="wikidata">Q64145662</idno>
           </person>
-          <person xml:id="rosse" sex="MALE" ana="http://www.wikidata.org/entity/Q64145659">
+          <person xml:id="rosse" sex="MALE">
             <persName>Rosse</persName>
+            <idno type="wikidata">Q64145659</idno>
           </person>
-          <person xml:id="macbeth" sex="MALE" ana="http://www.wikidata.org/entity/Q10322723">
+          <person xml:id="macbeth" sex="MALE">
             <persName>Macbeth</persName>
+            <idno type="wikidata">Q10322723</idno>
           </person>
-          <person xml:id="banquo" sex="MALE" ana="http://www.wikidata.org/entity/Q806945">
+          <person xml:id="banquo" sex="MALE">
             <persName>Banquo</persName>
+            <idno type="wikidata">Q806945</idno>
           </person>
-          <person xml:id="angus" sex="MALE" ana="http://www.wikidata.org/entity/Q64145663">
+          <person xml:id="angus" sex="MALE">
             <persName>Angus</persName>
+            <idno type="wikidata">Q64145663</idno>
           </person>
-          <person xml:id="lady_macbeth" sex="FEMALE" ana="http://www.wikidata.org/entity/Q2454065">
+          <person xml:id="lady_macbeth" sex="FEMALE">
             <persName>Lady Macbeth</persName>
+            <idno type="wikidata">Q2454065</idno>
           </person>
           <person xml:id="diener_i-5" sex="MALE">
             <persName>Ein Diener (I/5)</persName>
           </person>
-          <person xml:id="fleance" sex="MALE" ana="http://www.wikidata.org/entity/Q3429667">
+          <person xml:id="fleance" sex="MALE">
             <persName>Fleance</persName>
+            <idno type="wikidata">Q3429667</idno>
           </person>
-          <person xml:id="pfoertner" sex="MALE" ana="http://www.wikidata.org/entity/Q64145679">
+          <person xml:id="pfoertner" sex="MALE">
             <persName>Ein Pförtner</persName>
+            <idno type="wikidata">Q64145679</idno>
           </person>
-          <person xml:id="macduff" sex="MALE" ana="http://www.wikidata.org/entity/Q3842048">
+          <person xml:id="macduff" sex="MALE">
             <persName>Macduff</persName>
+            <idno type="wikidata">Q3842048</idno>
           </person>
-          <person xml:id="donalbain" sex="MALE" ana="http://www.wikidata.org/entity/Q5293903">
+          <person xml:id="donalbain" sex="MALE">
             <persName>Donalbain</persName>
+            <idno type="wikidata">Q5293903</idno>
           </person>
           <person xml:id="alter" sex="MALE">
             <persName>Ein alter Mann</persName>
@@ -117,23 +140,27 @@
           <person xml:id="diener_iii-1" sex="MALE">
             <persName>Ein Diener (III/1)</persName>
           </person>
-          <person xml:id="erster_moerder" sex="MALE" ana="http://www.wikidata.org/entity/Q64145673">
+          <person xml:id="erster_moerder" sex="MALE">
             <persName>Erster Mörder</persName>
+            <idno type="wikidata">Q64145673</idno>
           </person>
-          <person xml:id="zweiter_moerder" sex="MALE" ana="http://www.wikidata.org/entity/Q64145675">
+          <person xml:id="zweiter_moerder" sex="MALE">
             <persName>Zweiter Mörder</persName>
+            <idno type="wikidata">Q64145675</idno>
           </person>
           <person xml:id="diener_iii-2" sex="MALE">
             <persName>Ein Diener (III/2)</persName>
           </person>
-          <person xml:id="dritter_moerder" sex="MALE" ana="http://www.wikidata.org/entity/Q64145677">
+          <person xml:id="dritter_moerder" sex="MALE">
             <persName>Dritter Mörder</persName>
+            <idno type="wikidata">Q64145677</idno>
           </person>
           <personGrp xml:id="lords" sex="MALE">
             <name>Lords</name>
           </personGrp>
-          <person xml:id="hekate" sex="FEMALE" ana="http://www.wikidata.org/entity/Q64145668">
+          <person xml:id="hekate" sex="FEMALE">
             <persName>Hekate</persName>
+            <idno type="wikidata">Q64145668</idno>
           </person>
           <person xml:id="gesang" sex="UNKNOWN">
             <persName>Gesang</persName>
@@ -144,11 +171,13 @@
           <person xml:id="die_erscheinung" sex="UNKNOWN">
             <persName>Die Erscheinung</persName>
           </person>
-          <person xml:id="lady_macduff" sex="FEMALE" ana="http://www.wikidata.org/entity/Q6470383">
+          <person xml:id="lady_macduff" sex="FEMALE">
             <persName>Lady Macduff</persName>
+            <idno type="wikidata">Q6470383</idno>
           </person>
-          <person xml:id="sohn" sex="MALE" ana="http://www.wikidata.org/entity/Q6723008">
+          <person xml:id="sohn" sex="MALE">
             <persName>Macduffs kleiner Sohn</persName>
+            <idno type="wikidata">Q6723008</idno>
           </person>
           <person xml:id="bote_iv-2" sex="MALE">
             <persName>Ein Bote (IV/2)</persName>
@@ -156,31 +185,36 @@
           <person xml:id="moerder_iv-2" sex="MALE">
             <persName>Mörder (IV/2)</persName>
           </person>
-          <person xml:id="ein_englischer_arzt" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q64145681">
+          <person xml:id="ein_englischer_arzt" sex="MALE">
             <persName>Ein englischer Arzt</persName>
+            <idno type="wikidata">Q64145681</idno>
           </person>
-          <person xml:id="ein_schottischer_arzt" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q64145683">
+          <person xml:id="ein_schottischer_arzt" sex="MALE">
             <persName>Ein schottischer Arzt</persName>
+            <idno type="wikidata">Q64145683</idno>
           </person>
-          <person xml:id="kammerfrau" sex="FEMALE" ana="http://www.wikidata.org/entity/Q64145684">
+          <person xml:id="kammerfrau" sex="FEMALE">
             <persName>Eine Kammerfrau</persName>
+            <idno type="wikidata">Q64145684</idno>
           </person>
-          <person xml:id="menteth" sex="MALE" ana="http://www.wikidata.org/entity/Q64145664">
+          <person xml:id="menteth" sex="MALE">
             <persName>Menteth</persName>
+            <idno type="wikidata">Q64145664</idno>
           </person>
-          <person xml:id="cathness" sex="MALE" ana="http://www.wikidata.org/entity/Q64145665">
+          <person xml:id="cathness" sex="MALE">
             <persName>Cathness</persName>
+            <idno type="wikidata">Q64145665</idno>
           </person>
           <person xml:id="diener_v-3" sex="MALE">
             <persName>Ein Diener (V/3)</persName>
           </person>
-          <person xml:id="seyton" sex="MALE" ana="http://www.wikidata.org/entity/Q64145666">
+          <person xml:id="seyton" sex="MALE">
             <persName>Seyton</persName>
+            <idno type="wikidata">Q64145666</idno>
           </person>
-          <person xml:id="siward" sex="MALE" ana="http://www.wikidata.org/entity/Q68366">
+          <person xml:id="siward" sex="MALE">
             <persName>Siward</persName>
+            <idno type="wikidata">Q68366</idno>
           </person>
           <person xml:id="ein_soldat" sex="MALE">
             <persName>Ein Soldat</persName>
@@ -188,9 +222,9 @@
           <person xml:id="bote_v-5" sex="MALE">
             <persName>Ein Bote (V/5)</persName>
           </person>
-          <person xml:id="der_junge_siward" sex="MALE"
-            ana="http://www.wikidata.org/entity/Q16205679">
+          <person xml:id="der_junge_siward" sex="MALE">
             <persName>Der junge Siward</persName>
+            <idno type="wikidata">Q16205679</idno>
           </person>
         </listPerson>
       </particDesc>
@@ -202,17 +236,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1832">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000028"
-        passive="http://www.wikidata.org/entity/Q130283"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="605"/>
     <front>

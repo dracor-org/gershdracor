@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://dracor.org/tei.css"?>
 <?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="gersh000006" xml:lang="de">
@@ -49,13 +49,23 @@
           </availability>
         </bibl>
         <bibl type="originalSource">
-          <author>William Shakespeare</author>: <title level="a">Der Sturm</title>. In: <title
-            level="s">Sämtliche Werke in vier Bänden</title>. Herausgegeben von <editor>Anselm
-            Schlösser</editor>. Band <biblScope unit="volume">2</biblScope>: Komödien. Poetische
-          Werke. <edition>3. Auflage</edition>. <pubPlace>Berlin</pubPlace> und
-            <pubPlace>Weimar</pubPlace>: <publisher>Aufbau-Verlag</publisher>
-          <date>1975</date>, S. <biblScope unit="page" from="595" to="667"
-          >595–667</biblScope>.</bibl>
+          <author>William Shakespeare</author>:
+          <title level="a">Der Sturm</title>.
+          In: <title level="s">Sämtliche Werke in vier Bänden</title>.
+          Herausgegeben von <editor>Anselm Schlösser</editor>.
+          Band <biblScope unit="volume">2</biblScope>: Komödien. Poetische Werke.
+          <edition>3. Auflage</edition>.
+          <pubPlace>Berlin</pubPlace> und <pubPlace>Weimar</pubPlace>:
+          <publisher>Aufbau-Verlag</publisher>
+          <date>1975</date>,
+          S. <biblScope unit="page" from="595" to="667">595–667</biblScope>.
+        </bibl>
+        <bibl type="wikidata"><idno>Q86440</idno></bibl>
+        <listEvent>
+          <event type="print" when="1798">
+            <desc/>
+          </event>
+        </listEvent>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
@@ -67,14 +77,17 @@
           <person xml:id="bootsmann" sex="MALE">
             <persName>Ein Bootsmann</persName>
           </person>
-          <person xml:id="alonso" sex="MALE" ana="http://www.wikidata.org/entity/Q3337857">
+          <person xml:id="alonso" sex="MALE">
             <persName>Alonso</persName>
+            <idno type="wikidata">Q3337857</idno>
           </person>
-          <person xml:id="antonio" sex="MALE" ana="http://www.wikidata.org/entity/Q15703427">
+          <person xml:id="antonio" sex="MALE">
             <persName>Antonio</persName>
+            <idno type="wikidata">Q15703427</idno>
           </person>
-          <person xml:id="gonzalo" sex="MALE" ana="http://www.wikidata.org/entity/Q5582168">
+          <person xml:id="gonzalo" sex="MALE">
             <persName>Gonzalo</persName>
+            <idno type="wikidata">Q5582168</idno>
           </person>
           <person xml:id="sebastian" sex="MALE">
             <persName>Sebastian</persName>
@@ -82,44 +95,55 @@
           <personGrp xml:id="matrosen" sex="MALE">
             <name>Matrosen</name>
           </personGrp>
-          <person xml:id="miranda" sex="FEMALE" ana="http://www.wikidata.org/entity/Q634983">
+          <person xml:id="miranda" sex="FEMALE">
             <persName>Miranda</persName>
+            <idno type="wikidata">Q634983</idno>
           </person>
-          <person xml:id="prospero" sex="MALE" ana="http://www.wikidata.org/entity/Q978952">
+          <person xml:id="prospero" sex="MALE">
             <persName>Prospero</persName>
+            <idno type="wikidata">Q978952</idno>
           </person>
-          <person xml:id="ariel" sex="UNKNOWN" ana="http://www.wikidata.org/entity/Q658028">
+          <person xml:id="ariel" sex="UNKNOWN">
             <persName>Ariel</persName>
+            <idno type="wikidata">Q658028</idno>
           </person>
-          <person xml:id="caliban" sex="MALE" ana="http://www.wikidata.org/entity/Q533120">
+          <person xml:id="caliban" sex="MALE">
             <persName>Caliban</persName>
+            <idno type="wikidata">Q533120</idno>
           </person>
           <personGrp xml:id="zerstreute_stimmen_chor" sex="UNKNOWN">
             <name>Zerstreute Stimmen/Chor</name>
           </personGrp>
-          <person xml:id="ferdinand" sex="MALE" ana="http://www.wikidata.org/entity/Q5443792">
+          <person xml:id="ferdinand" sex="MALE">
             <persName>Ferdinand</persName>
+            <idno type="wikidata">Q5443792</idno>
           </person>
           <person xml:id="adrian" sex="MALE">
             <persName>Adrian</persName>
           </person>
-          <person xml:id="francisco" sex="MALE" ana="http://www.wikidata.org/entity/Q70202832">
+          <person xml:id="francisco" sex="MALE">
             <persName>Francisco</persName>
+            <idno type="wikidata">Q70202832</idno>
           </person>
-          <person xml:id="trinculo" sex="MALE" ana="http://www.wikidata.org/entity/Q70204054">
+          <person xml:id="trinculo" sex="MALE">
             <persName>Trinculo</persName>
+            <idno type="wikidata">Q70204054</idno>
           </person>
-          <person xml:id="stephano" sex="MALE" ana="http://www.wikidata.org/entity/Q7608448">
+          <person xml:id="stephano" sex="MALE">
             <persName>Stephano</persName>
+            <idno type="wikidata">Q7608448</idno>
           </person>
-          <person xml:id="iris" sex="FEMALE" ana="http://www.wikidata.org/entity/Q184570">
+          <person xml:id="iris" sex="FEMALE">
             <persName>Iris</persName>
+            <idno type="wikidata">Q184570</idno>
           </person>
-          <person xml:id="ceres" sex="FEMALE" ana="http://www.wikidata.org/entity/Q32102">
+          <person xml:id="ceres" sex="FEMALE">
             <persName>Ceres</persName>
+            <idno type="wikidata">Q32102</idno>
           </person>
-          <person xml:id="juno" sex="FEMALE" ana="http://www.wikidata.org/entity/Q125046">
+          <person xml:id="juno" sex="FEMALE">
             <persName>Juno</persName>
+            <idno type="wikidata">Q125046</idno>
           </person>
         </listPerson>
       </particDesc>
@@ -131,17 +155,6 @@
       </textClass>
     </profileDesc>
   </teiHeader>
-  <standOff>
-    <listEvent>
-      <event type="print" when="1798">
-        <desc/>
-      </event>
-    </listEvent>
-    <listRelation>
-      <relation name="wikidata" active="https://dracor.org/entity/gersh000006"
-        passive="http://www.wikidata.org/entity/Q86440"/>
-    </listRelation>
-  </standOff>
   <text>
     <pb n="595"/>
     <front>
