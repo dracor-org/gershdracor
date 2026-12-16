@@ -155,7 +155,7 @@
           </personGrp>
           <person xml:id="bianca" sex="FEMALE">
             <persName>Bianca</persName>
-            <idno type="wikidata">Q5371628</idno>
+            <idno type="wikidata">Q4902480</idno>
           </person>
           <person xml:id="lodovico" sex="MALE">
             <persName>Lodovico</persName>

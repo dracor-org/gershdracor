@@ -111,7 +111,7 @@
           </person>
           <person xml:id="romeo" sex="MALE">
             <persName>Romeo</persName>
-            <idno type="wikidata">Q15829750</idno>
+            <idno type="wikidata">Q673361</idno>
           </person>
           <person xml:id="paris" sex="MALE">
             <persName>Graf Paris</persName>
